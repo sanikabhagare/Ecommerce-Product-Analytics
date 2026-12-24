@@ -1,0 +1,601 @@
+customer_id,first_name,last_name,email,signup_date,city,state,country,acquisition_channel,customer_segment
+CUST00001,Aarav,Deshmukh,customer00001@example.com,2025-04-05,Pune,Maharashtra,India,Paid Search,New
+CUST00002,Arjun,Patil,customer00002@example.com,2025-09-29,Pune,Maharashtra,India,Referral,New
+CUST00003,Vivaan,Khan,customer00003@example.com,2025-03-30,Mumbai,Maharashtra,India,Email,Loyal
+CUST00004,Arjun,Khan,customer00004@example.com,2025-10-29,Mumbai,Maharashtra,India,Email,Returning
+CUST00005,Meera,Mehta,customer00005@example.com,2025-04-22,Delhi,Delhi,India,Organic Search,New
+CUST00006,Riya,Deshmukh,customer00006@example.com,2025-02-18,Satara,Maharashtra,India,Paid Search,Returning
+CUST00007,Vivaan,Joshi,customer00007@example.com,2025-01-19,Pune,Maharashtra,India,Social Media,Returning
+CUST00008,Ananya,Sharma,customer00008@example.com,2025-07-24,Ahmedabad,Gujarat,India,Email,New
+CUST00009,Vivaan,Kulkarni,customer00009@example.com,2025-04-30,Satara,Maharashtra,India,Email,Returning
+CUST00010,Ishita,Patil,customer00010@example.com,2024-12-24,Ahmedabad,Gujarat,India,Paid Search,Returning
+CUST00011,Ishita,Patil,customer00011@example.com,2025-06-13,Pune,Maharashtra,India,Social Media,Returning
+CUST00012,Aditya,Gupta,customer00012@example.com,2025-05-31,Chennai,Tamil Nadu,India,Paid Search,Loyal
+CUST00013,Vivaan,Mehta,customer00013@example.com,2025-10-22,Hyderabad,Telangana,India,Paid Search,Loyal
+CUST00014,Aditya,Reddy,customer00014@example.com,2025-06-13,Delhi,Delhi,India,Social Media,Loyal
+CUST00015,Ishita,Gupta,customer00015@example.com,2024-12-29,Nagpur,Maharashtra,India,Paid Search,New
+CUST00016,Kabir,Deshmukh,customer00016@example.com,2025-01-03,Chennai,Tamil Nadu,India,Paid Search,Loyal
+CUST00017,Ishita,Reddy,customer00017@example.com,2025-06-21,Chennai,Tamil Nadu,India,Referral,New
+CUST00018,Aditya,Khan,customer00018@example.com,2025-09-14,Hyderabad,Telangana,India,Email,Returning
+CUST00019,Kabir,Mehta,customer00019@example.com,2025-06-23,Ahmedabad,Gujarat,India,Social Media,New
+CUST00020,Arjun,Reddy,customer00020@example.com,2025-01-16,Bengaluru,Karnataka,India,Organic Search,New
+CUST00021,Aditya,Joshi,customer00021@example.com,2025-10-02,Bengaluru,Karnataka,India,Organic Search,Returning
+CUST00022,Sara,Reddy,customer00022@example.com,2025-08-28,Satara,Maharashtra,India,Social Media,Loyal
+CUST00023,Vivaan,Kulkarni,customer00023@example.com,2025-04-16,Mumbai,Maharashtra,India,Social Media,New
+CUST00024,Kabir,Iyer,customer00024@example.com,2025-07-21,Hyderabad,Telangana,India,Organic Search,Loyal
+CUST00025,Arjun,Iyer,customer00025@example.com,2025-08-17,Hyderabad,Telangana,India,Organic Search,Loyal
+CUST00026,Arjun,Mehta,customer00026@example.com,2025-03-12,Hyderabad,Telangana,India,Paid Search,Returning
+CUST00027,Arjun,Kulkarni,customer00027@example.com,2024-12-01,Bengaluru,Karnataka,India,Email,Returning
+CUST00028,Aarav,Patil,customer00028@example.com,2025-06-04,Nashik,Maharashtra,India,Social Media,New
+CUST00029,Ishita,Mehta,customer00029@example.com,2025-01-10,Mumbai,Maharashtra,India,Organic Search,Loyal
+CUST00030,Vivaan,Kulkarni,customer00030@example.com,2025-02-03,Nashik,Maharashtra,India,Paid Search,Loyal
+CUST00031,Arjun,Iyer,customer00031@example.com,2025-04-15,Nashik,Maharashtra,India,Email,Loyal
+CUST00032,Ishita,Kulkarni,customer00032@example.com,2025-11-19,Satara,Maharashtra,India,Paid Search,Loyal
+CUST00033,Kabir,Gupta,customer00033@example.com,2025-07-13,Hyderabad,Telangana,India,Email,Returning
+CUST00034,Ishita,Khan,customer00034@example.com,2025-01-02,Pune,Maharashtra,India,Social Media,New
+CUST00035,Arjun,Khan,customer00035@example.com,2025-09-28,Ahmedabad,Gujarat,India,Paid Search,New
+CUST00036,Aarav,Khan,customer00036@example.com,2025-01-04,Pune,Maharashtra,India,Organic Search,Returning
+CUST00037,Arjun,Khan,customer00037@example.com,2025-04-22,Pune,Maharashtra,India,Referral,New
+CUST00038,Aditya,Mehta,customer00038@example.com,2025-09-22,Nagpur,Maharashtra,India,Referral,New
+CUST00039,Kabir,Khan,customer00039@example.com,2025-01-18,Nashik,Maharashtra,India,Organic Search,Loyal
+CUST00040,Riya,Joshi,customer00040@example.com,2025-06-29,Satara,Maharashtra,India,Referral,Loyal
+CUST00041,Vivaan,Sharma,customer00041@example.com,2025-06-25,Mumbai,Maharashtra,India,Social Media,New
+CUST00042,Ishita,Khan,customer00042@example.com,2025-09-01,Delhi,Delhi,India,Referral,New
+CUST00043,Aditya,Deshmukh,customer00043@example.com,2025-07-25,Satara,Maharashtra,India,Paid Search,New
+CUST00044,Arjun,Patil,customer00044@example.com,2024-12-26,Nashik,Maharashtra,India,Email,New
+CUST00045,Ishita,Iyer,customer00045@example.com,2025-06-27,Pune,Maharashtra,India,Referral,Returning
+CUST00046,Kabir,Sharma,customer00046@example.com,2025-02-23,Delhi,Delhi,India,Referral,New
+CUST00047,Ananya,Reddy,customer00047@example.com,2025-04-26,Satara,Maharashtra,India,Referral,Loyal
+CUST00048,Meera,Iyer,customer00048@example.com,2025-03-08,Nagpur,Maharashtra,India,Social Media,New
+CUST00049,Sara,Kulkarni,customer00049@example.com,2025-01-01,Mumbai,Maharashtra,India,Social Media,New
+CUST00050,Sara,Reddy,customer00050@example.com,2025-08-15,Mumbai,Maharashtra,India,Email,New
+CUST00051,Arjun,Patil,customer00051@example.com,2025-03-06,Mumbai,Maharashtra,India,Organic Search,Loyal
+CUST00052,Ishita,Joshi,customer00052@example.com,2025-01-31,Pune,Maharashtra,India,Email,New
+CUST00053,Sara,Sharma,customer00053@example.com,2025-10-14,Ahmedabad,Gujarat,India,Organic Search,Returning
+CUST00054,Sara,Kulkarni,customer00054@example.com,2025-05-11,Ahmedabad,Gujarat,India,Social Media,New
+CUST00055,Ishita,Deshmukh,customer00055@example.com,2025-06-21,Chennai,Tamil Nadu,India,Paid Search,Loyal
+CUST00056,Meera,Gupta,customer00056@example.com,2025-01-07,Hyderabad,Telangana,India,Organic Search,Returning
+CUST00057,Sara,Patil,customer00057@example.com,2025-01-07,Ahmedabad,Gujarat,India,Email,New
+CUST00058,Ananya,Iyer,customer00058@example.com,2025-05-28,Nagpur,Maharashtra,India,Organic Search,New
+CUST00059,Ananya,Iyer,customer00059@example.com,2025-07-13,Chennai,Tamil Nadu,India,Email,Loyal
+CUST00060,Sara,Kulkarni,customer00060@example.com,2024-12-05,Hyderabad,Telangana,India,Email,Returning
+CUST00061,Aditya,Deshmukh,customer00061@example.com,2025-01-29,Pune,Maharashtra,India,Organic Search,Loyal
+CUST00062,Aditya,Deshmukh,customer00062@example.com,2025-04-24,Nagpur,Maharashtra,India,Email,New
+CUST00063,Ishita,Deshmukh,customer00063@example.com,2025-08-16,Chennai,Tamil Nadu,India,Referral,Returning
+CUST00064,Vivaan,Joshi,customer00064@example.com,2025-04-21,Mumbai,Maharashtra,India,Organic Search,New
+CUST00065,Aditya,Deshmukh,customer00065@example.com,2025-02-21,Chennai,Tamil Nadu,India,Referral,Loyal
+CUST00066,Arjun,Sharma,customer00066@example.com,2025-01-27,Satara,Maharashtra,India,Organic Search,Loyal
+CUST00067,Arjun,Sharma,customer00067@example.com,2025-06-08,Bengaluru,Karnataka,India,Email,Loyal
+CUST00068,Kabir,Iyer,customer00068@example.com,2024-12-22,Bengaluru,Karnataka,India,Social Media,Returning
+CUST00069,Riya,Khan,customer00069@example.com,2025-11-15,Mumbai,Maharashtra,India,Paid Search,Loyal
+CUST00070,Riya,Kulkarni,customer00070@example.com,2025-06-27,Pune,Maharashtra,India,Email,Loyal
+CUST00071,Ishita,Iyer,customer00071@example.com,2025-03-01,Bengaluru,Karnataka,India,Referral,New
+CUST00072,Riya,Joshi,customer00072@example.com,2025-11-08,Bengaluru,Karnataka,India,Paid Search,Returning
+CUST00073,Vivaan,Joshi,customer00073@example.com,2024-12-20,Bengaluru,Karnataka,India,Referral,New
+CUST00074,Meera,Gupta,customer00074@example.com,2025-05-06,Delhi,Delhi,India,Paid Search,New
+CUST00075,Ishita,Joshi,customer00075@example.com,2025-05-18,Mumbai,Maharashtra,India,Social Media,New
+CUST00076,Riya,Kulkarni,customer00076@example.com,2025-06-23,Hyderabad,Telangana,India,Email,Returning
+CUST00077,Vivaan,Deshmukh,customer00077@example.com,2025-03-02,Mumbai,Maharashtra,India,Email,Returning
+CUST00078,Vivaan,Mehta,customer00078@example.com,2025-07-11,Mumbai,Maharashtra,India,Social Media,Loyal
+CUST00079,Kabir,Mehta,customer00079@example.com,2025-08-19,Chennai,Tamil Nadu,India,Organic Search,Returning
+CUST00080,Ishita,Deshmukh,customer00080@example.com,2024-12-23,Ahmedabad,Gujarat,India,Referral,New
+CUST00081,Arjun,Khan,customer00081@example.com,2025-06-05,Nagpur,Maharashtra,India,Referral,New
+CUST00082,Sara,Gupta,customer00082@example.com,2025-11-05,Chennai,Tamil Nadu,India,Organic Search,Loyal
+CUST00083,Arjun,Deshmukh,customer00083@example.com,2025-11-07,Hyderabad,Telangana,India,Referral,Returning
+CUST00084,Ananya,Kulkarni,customer00084@example.com,2025-02-04,Satara,Maharashtra,India,Paid Search,Returning
+CUST00085,Aditya,Mehta,customer00085@example.com,2025-09-18,Satara,Maharashtra,India,Social Media,Returning
+CUST00086,Aarav,Deshmukh,customer00086@example.com,2025-04-26,Nagpur,Maharashtra,India,Paid Search,Returning
+CUST00087,Sara,Gupta,customer00087@example.com,2025-07-27,Ahmedabad,Gujarat,India,Referral,Returning
+CUST00088,Arjun,Reddy,customer00088@example.com,2025-02-25,Delhi,Delhi,India,Organic Search,Returning
+CUST00089,Sara,Gupta,customer00089@example.com,2025-01-17,Nagpur,Maharashtra,India,Paid Search,Loyal
+CUST00090,Ishita,Khan,customer00090@example.com,2025-02-14,Hyderabad,Telangana,India,Organic Search,New
+CUST00091,Meera,Mehta,customer00091@example.com,2025-01-07,Delhi,Delhi,India,Referral,Returning
+CUST00092,Ishita,Joshi,customer00092@example.com,2025-08-11,Ahmedabad,Gujarat,India,Referral,New
+CUST00093,Aarav,Patil,customer00093@example.com,2025-07-06,Bengaluru,Karnataka,India,Paid Search,New
+CUST00094,Meera,Sharma,customer00094@example.com,2025-09-12,Nagpur,Maharashtra,India,Paid Search,New
+CUST00095,Aditya,Reddy,customer00095@example.com,2025-11-07,Nashik,Maharashtra,India,Email,Loyal
+CUST00096,Riya,Reddy,customer00096@example.com,2025-10-10,Ahmedabad,Gujarat,India,Email,Returning
+CUST00097,Meera,Iyer,customer00097@example.com,2025-08-01,Nagpur,Maharashtra,India,Referral,Returning
+CUST00098,Ananya,Kulkarni,customer00098@example.com,2025-08-06,Delhi,Delhi,India,Paid Search,Returning
+CUST00099,Vivaan,Deshmukh,customer00099@example.com,2025-03-31,Nashik,Maharashtra,India,Social Media,Returning
+CUST00100,Arjun,Patil,customer00100@example.com,2025-02-09,Chennai,Tamil Nadu,India,Paid Search,New
+CUST00101,Aditya,Khan,customer00101@example.com,2025-01-02,Satara,Maharashtra,India,Referral,Returning
+CUST00102,Arjun,Reddy,customer00102@example.com,2025-07-01,Chennai,Tamil Nadu,India,Organic Search,New
+CUST00103,Kabir,Mehta,customer00103@example.com,2025-11-22,Satara,Maharashtra,India,Organic Search,Loyal
+CUST00104,Meera,Sharma,customer00104@example.com,2025-05-30,Satara,Maharashtra,India,Social Media,Returning
+CUST00105,Arjun,Kulkarni,customer00105@example.com,2025-10-05,Satara,Maharashtra,India,Paid Search,Returning
+CUST00106,Ananya,Joshi,customer00106@example.com,2025-08-06,Delhi,Delhi,India,Organic Search,Returning
+CUST00107,Kabir,Iyer,customer00107@example.com,2025-07-28,Chennai,Tamil Nadu,India,Paid Search,Loyal
+CUST00108,Aarav,Joshi,customer00108@example.com,2025-09-30,Nagpur,Maharashtra,India,Email,Loyal
+CUST00109,Vivaan,Joshi,customer00109@example.com,2025-02-08,Mumbai,Maharashtra,India,Referral,New
+CUST00110,Ananya,Joshi,customer00110@example.com,2025-05-17,Mumbai,Maharashtra,India,Paid Search,Returning
+CUST00111,Riya,Joshi,customer00111@example.com,2025-04-22,Chennai,Tamil Nadu,India,Referral,Returning
+CUST00112,Meera,Sharma,customer00112@example.com,2025-09-03,Pune,Maharashtra,India,Organic Search,Returning
+CUST00113,Vivaan,Sharma,customer00113@example.com,2024-12-16,Delhi,Delhi,India,Paid Search,New
+CUST00114,Sara,Iyer,customer00114@example.com,2025-04-02,Mumbai,Maharashtra,India,Paid Search,Returning
+CUST00115,Sara,Khan,customer00115@example.com,2025-07-27,Pune,Maharashtra,India,Social Media,Returning
+CUST00116,Sara,Mehta,customer00116@example.com,2025-01-28,Bengaluru,Karnataka,India,Paid Search,Returning
+CUST00117,Sara,Sharma,customer00117@example.com,2025-05-09,Pune,Maharashtra,India,Email,Loyal
+CUST00118,Kabir,Khan,customer00118@example.com,2025-01-08,Satara,Maharashtra,India,Email,Loyal
+CUST00119,Vivaan,Deshmukh,customer00119@example.com,2025-11-16,Delhi,Delhi,India,Email,New
+CUST00120,Aarav,Gupta,customer00120@example.com,2025-08-30,Ahmedabad,Gujarat,India,Referral,Loyal
+CUST00121,Vivaan,Kulkarni,customer00121@example.com,2025-10-28,Chennai,Tamil Nadu,India,Social Media,New
+CUST00122,Meera,Patil,customer00122@example.com,2025-07-10,Satara,Maharashtra,India,Social Media,Loyal
+CUST00123,Aditya,Joshi,customer00123@example.com,2025-03-01,Nashik,Maharashtra,India,Email,Loyal
+CUST00124,Sara,Kulkarni,customer00124@example.com,2025-08-05,Hyderabad,Telangana,India,Referral,Returning
+CUST00125,Ananya,Gupta,customer00125@example.com,2025-04-05,Ahmedabad,Gujarat,India,Organic Search,Returning
+CUST00126,Ishita,Reddy,customer00126@example.com,2025-09-18,Nashik,Maharashtra,India,Email,Loyal
+CUST00127,Riya,Sharma,customer00127@example.com,2025-08-11,Satara,Maharashtra,India,Social Media,New
+CUST00128,Ishita,Gupta,customer00128@example.com,2025-04-12,Nashik,Maharashtra,India,Social Media,Returning
+CUST00129,Ananya,Kulkarni,customer00129@example.com,2024-12-06,Ahmedabad,Gujarat,India,Email,New
+CUST00130,Ishita,Joshi,customer00130@example.com,2025-08-08,Pune,Maharashtra,India,Email,New
+CUST00131,Meera,Reddy,customer00131@example.com,2024-12-09,Nashik,Maharashtra,India,Organic Search,Returning
+CUST00132,Kabir,Khan,customer00132@example.com,2025-05-06,Delhi,Delhi,India,Email,Returning
+CUST00133,Arjun,Kulkarni,customer00133@example.com,2025-05-26,Nashik,Maharashtra,India,Referral,Loyal
+CUST00134,Riya,Gupta,customer00134@example.com,2025-11-25,Nagpur,Maharashtra,India,Referral,Returning
+CUST00135,Ananya,Khan,customer00135@example.com,2025-01-31,Hyderabad,Telangana,India,Paid Search,Returning
+CUST00136,Arjun,Iyer,customer00136@example.com,2025-03-09,Pune,Maharashtra,India,Paid Search,Loyal
+CUST00137,Ananya,Mehta,customer00137@example.com,2025-08-26,Nashik,Maharashtra,India,Email,Returning
+CUST00138,Ishita,Deshmukh,customer00138@example.com,2025-03-27,Pune,Maharashtra,India,Social Media,New
+CUST00139,Aarav,Kulkarni,customer00139@example.com,2025-02-03,Hyderabad,Telangana,India,Social Media,New
+CUST00140,Arjun,Deshmukh,customer00140@example.com,2025-11-23,Mumbai,Maharashtra,India,Paid Search,Loyal
+CUST00141,Vivaan,Sharma,customer00141@example.com,2025-09-20,Nashik,Maharashtra,India,Social Media,Returning
+CUST00142,Meera,Gupta,customer00142@example.com,2025-03-05,Nashik,Maharashtra,India,Organic Search,Returning
+CUST00143,Vivaan,Patil,customer00143@example.com,2025-06-24,Nashik,Maharashtra,India,Referral,New
+CUST00144,Aarav,Iyer,customer00144@example.com,2025-02-15,Ahmedabad,Gujarat,India,Email,Returning
+CUST00145,Ishita,Patil,customer00145@example.com,2025-09-12,Pune,Maharashtra,India,Referral,Loyal
+CUST00146,Sara,Khan,customer00146@example.com,2025-08-25,Ahmedabad,Gujarat,India,Referral,Returning
+CUST00147,Ananya,Mehta,customer00147@example.com,2025-07-08,Nashik,Maharashtra,India,Social Media,Loyal
+CUST00148,Aarav,Mehta,customer00148@example.com,2025-01-20,Ahmedabad,Gujarat,India,Paid Search,Loyal
+CUST00149,Ananya,Patil,customer00149@example.com,2025-02-19,Delhi,Delhi,India,Paid Search,New
+CUST00150,Vivaan,Iyer,customer00150@example.com,2024-12-02,Nagpur,Maharashtra,India,Referral,Returning
+CUST00151,Meera,Deshmukh,customer00151@example.com,2024-12-17,Ahmedabad,Gujarat,India,Paid Search,Returning
+CUST00152,Meera,Patil,customer00152@example.com,2025-11-17,Hyderabad,Telangana,India,Paid Search,Returning
+CUST00153,Ishita,Joshi,customer00153@example.com,2025-01-28,Ahmedabad,Gujarat,India,Email,New
+CUST00154,Ananya,Iyer,customer00154@example.com,2025-01-06,Bengaluru,Karnataka,India,Organic Search,New
+CUST00155,Sara,Mehta,customer00155@example.com,2025-04-27,Hyderabad,Telangana,India,Referral,New
+CUST00156,Ananya,Joshi,customer00156@example.com,2025-04-19,Nashik,Maharashtra,India,Email,Loyal
+CUST00157,Meera,Patil,customer00157@example.com,2025-10-03,Nashik,Maharashtra,India,Organic Search,Returning
+CUST00158,Sara,Deshmukh,customer00158@example.com,2024-12-14,Chennai,Tamil Nadu,India,Organic Search,New
+CUST00159,Sara,Sharma,customer00159@example.com,2025-11-10,Ahmedabad,Gujarat,India,Social Media,Loyal
+CUST00160,Aditya,Reddy,customer00160@example.com,2025-08-23,Mumbai,Maharashtra,India,Referral,Returning
+CUST00161,Sara,Joshi,customer00161@example.com,2025-10-22,Bengaluru,Karnataka,India,Referral,New
+CUST00162,Riya,Joshi,customer00162@example.com,2025-05-20,Nashik,Maharashtra,India,Social Media,Loyal
+CUST00163,Aditya,Gupta,customer00163@example.com,2025-06-29,Pune,Maharashtra,India,Referral,Returning
+CUST00164,Arjun,Sharma,customer00164@example.com,2025-07-21,Satara,Maharashtra,India,Organic Search,Returning
+CUST00165,Riya,Patil,customer00165@example.com,2025-06-25,Hyderabad,Telangana,India,Email,New
+CUST00166,Meera,Joshi,customer00166@example.com,2024-12-28,Nagpur,Maharashtra,India,Paid Search,Loyal
+CUST00167,Sara,Reddy,customer00167@example.com,2025-10-17,Chennai,Tamil Nadu,India,Referral,New
+CUST00168,Ananya,Kulkarni,customer00168@example.com,2025-02-06,Delhi,Delhi,India,Social Media,Returning
+CUST00169,Vivaan,Sharma,customer00169@example.com,2025-10-19,Nashik,Maharashtra,India,Email,New
+CUST00170,Ananya,Kulkarni,customer00170@example.com,2024-12-08,Bengaluru,Karnataka,India,Email,Returning
+CUST00171,Ishita,Patil,customer00171@example.com,2025-07-25,Pune,Maharashtra,India,Organic Search,Loyal
+CUST00172,Meera,Deshmukh,customer00172@example.com,2025-08-18,Bengaluru,Karnataka,India,Social Media,Returning
+CUST00173,Meera,Khan,customer00173@example.com,2025-07-22,Nashik,Maharashtra,India,Email,New
+CUST00174,Ishita,Mehta,customer00174@example.com,2025-08-18,Satara,Maharashtra,India,Paid Search,New
+CUST00175,Kabir,Gupta,customer00175@example.com,2025-08-17,Hyderabad,Telangana,India,Social Media,New
+CUST00176,Ananya,Mehta,customer00176@example.com,2025-09-23,Hyderabad,Telangana,India,Referral,New
+CUST00177,Arjun,Reddy,customer00177@example.com,2025-05-26,Nashik,Maharashtra,India,Social Media,Loyal
+CUST00178,Kabir,Reddy,customer00178@example.com,2025-05-14,Nagpur,Maharashtra,India,Paid Search,Loyal
+CUST00179,Sara,Joshi,customer00179@example.com,2025-03-30,Delhi,Delhi,India,Referral,New
+CUST00180,Meera,Joshi,customer00180@example.com,2025-06-16,Chennai,Tamil Nadu,India,Paid Search,Returning
+CUST00181,Aditya,Kulkarni,customer00181@example.com,2025-09-29,Mumbai,Maharashtra,India,Social Media,New
+CUST00182,Vivaan,Kulkarni,customer00182@example.com,2025-07-22,Nashik,Maharashtra,India,Organic Search,Loyal
+CUST00183,Kabir,Iyer,customer00183@example.com,2025-01-08,Bengaluru,Karnataka,India,Referral,Returning
+CUST00184,Sara,Joshi,customer00184@example.com,2025-10-29,Chennai,Tamil Nadu,India,Organic Search,Returning
+CUST00185,Kabir,Gupta,customer00185@example.com,2025-10-17,Nagpur,Maharashtra,India,Referral,Loyal
+CUST00186,Sara,Patil,customer00186@example.com,2025-03-31,Mumbai,Maharashtra,India,Social Media,New
+CUST00187,Kabir,Patil,customer00187@example.com,2025-10-21,Pune,Maharashtra,India,Organic Search,Returning
+CUST00188,Ananya,Sharma,customer00188@example.com,2024-12-24,Bengaluru,Karnataka,India,Social Media,New
+CUST00189,Riya,Gupta,customer00189@example.com,2025-07-09,Hyderabad,Telangana,India,Paid Search,New
+CUST00190,Kabir,Mehta,customer00190@example.com,2025-11-15,Nagpur,Maharashtra,India,Paid Search,New
+CUST00191,Vivaan,Mehta,customer00191@example.com,2025-06-14,Bengaluru,Karnataka,India,Email,Loyal
+CUST00192,Meera,Mehta,customer00192@example.com,2025-02-12,Delhi,Delhi,India,Paid Search,Returning
+CUST00193,Meera,Deshmukh,customer00193@example.com,2025-11-07,Hyderabad,Telangana,India,Organic Search,Returning
+CUST00194,Arjun,Iyer,customer00194@example.com,2025-01-07,Hyderabad,Telangana,India,Referral,Returning
+CUST00195,Ananya,Joshi,customer00195@example.com,2025-11-19,Ahmedabad,Gujarat,India,Social Media,Returning
+CUST00196,Ishita,Joshi,customer00196@example.com,2025-08-05,Hyderabad,Telangana,India,Organic Search,New
+CUST00197,Sara,Gupta,customer00197@example.com,2025-09-21,Satara,Maharashtra,India,Social Media,Loyal
+CUST00198,Aarav,Joshi,customer00198@example.com,2025-04-20,Hyderabad,Telangana,India,Organic Search,Loyal
+CUST00199,Sara,Reddy,customer00199@example.com,2025-04-26,Mumbai,Maharashtra,India,Paid Search,Loyal
+CUST00200,Ishita,Khan,customer00200@example.com,2025-10-14,Chennai,Tamil Nadu,India,Social Media,Loyal
+CUST00201,Vivaan,Sharma,customer00201@example.com,2025-05-08,Bengaluru,Karnataka,India,Referral,New
+CUST00202,Riya,Iyer,customer00202@example.com,2025-01-16,Ahmedabad,Gujarat,India,Social Media,Returning
+CUST00203,Aditya,Khan,customer00203@example.com,2025-02-06,Satara,Maharashtra,India,Email,Returning
+CUST00204,Arjun,Deshmukh,customer00204@example.com,2025-02-23,Nagpur,Maharashtra,India,Social Media,Returning
+CUST00205,Riya,Patil,customer00205@example.com,2025-07-28,Hyderabad,Telangana,India,Organic Search,New
+CUST00206,Kabir,Kulkarni,customer00206@example.com,2025-06-06,Delhi,Delhi,India,Organic Search,Returning
+CUST00207,Ananya,Kulkarni,customer00207@example.com,2025-02-02,Mumbai,Maharashtra,India,Referral,Returning
+CUST00208,Sara,Joshi,customer00208@example.com,2025-10-23,Hyderabad,Telangana,India,Social Media,New
+CUST00209,Meera,Sharma,customer00209@example.com,2025-10-14,Delhi,Delhi,India,Email,Returning
+CUST00210,Ishita,Patil,customer00210@example.com,2025-10-22,Ahmedabad,Gujarat,India,Referral,Loyal
+CUST00211,Kabir,Patil,customer00211@example.com,2025-02-10,Hyderabad,Telangana,India,Organic Search,New
+CUST00212,Meera,Patil,customer00212@example.com,2025-01-19,Hyderabad,Telangana,India,Paid Search,Loyal
+CUST00213,Kabir,Reddy,customer00213@example.com,2025-06-08,Bengaluru,Karnataka,India,Email,Returning
+CUST00214,Aditya,Joshi,customer00214@example.com,2025-11-01,Ahmedabad,Gujarat,India,Organic Search,Returning
+CUST00215,Kabir,Deshmukh,customer00215@example.com,2024-12-17,Ahmedabad,Gujarat,India,Social Media,New
+CUST00216,Meera,Khan,customer00216@example.com,2025-06-04,Nashik,Maharashtra,India,Organic Search,Loyal
+CUST00217,Arjun,Gupta,customer00217@example.com,2025-01-01,Chennai,Tamil Nadu,India,Referral,Returning
+CUST00218,Vivaan,Reddy,customer00218@example.com,2025-01-16,Delhi,Delhi,India,Paid Search,Loyal
+CUST00219,Aarav,Sharma,customer00219@example.com,2025-05-20,Ahmedabad,Gujarat,India,Paid Search,New
+CUST00220,Ishita,Patil,customer00220@example.com,2025-09-10,Ahmedabad,Gujarat,India,Paid Search,Loyal
+CUST00221,Ishita,Gupta,customer00221@example.com,2025-02-14,Delhi,Delhi,India,Email,New
+CUST00222,Aditya,Iyer,customer00222@example.com,2025-09-03,Hyderabad,Telangana,India,Social Media,New
+CUST00223,Aarav,Iyer,customer00223@example.com,2024-12-08,Pune,Maharashtra,India,Social Media,New
+CUST00224,Riya,Sharma,customer00224@example.com,2025-02-28,Ahmedabad,Gujarat,India,Social Media,New
+CUST00225,Kabir,Kulkarni,customer00225@example.com,2025-01-28,Bengaluru,Karnataka,India,Organic Search,Returning
+CUST00226,Riya,Kulkarni,customer00226@example.com,2025-09-30,Nashik,Maharashtra,India,Organic Search,Returning
+CUST00227,Ishita,Mehta,customer00227@example.com,2024-12-23,Nagpur,Maharashtra,India,Email,Returning
+CUST00228,Aarav,Sharma,customer00228@example.com,2025-08-03,Nashik,Maharashtra,India,Referral,Returning
+CUST00229,Meera,Reddy,customer00229@example.com,2025-01-07,Pune,Maharashtra,India,Organic Search,Returning
+CUST00230,Aditya,Patil,customer00230@example.com,2025-02-03,Ahmedabad,Gujarat,India,Social Media,Loyal
+CUST00231,Arjun,Gupta,customer00231@example.com,2025-06-14,Ahmedabad,Gujarat,India,Email,Loyal
+CUST00232,Meera,Kulkarni,customer00232@example.com,2025-10-06,Hyderabad,Telangana,India,Referral,New
+CUST00233,Arjun,Khan,customer00233@example.com,2025-07-09,Pune,Maharashtra,India,Referral,New
+CUST00234,Riya,Reddy,customer00234@example.com,2025-06-23,Satara,Maharashtra,India,Referral,Loyal
+CUST00235,Riya,Joshi,customer00235@example.com,2025-05-10,Pune,Maharashtra,India,Social Media,Returning
+CUST00236,Meera,Patil,customer00236@example.com,2025-01-16,Bengaluru,Karnataka,India,Organic Search,New
+CUST00237,Vivaan,Gupta,customer00237@example.com,2025-02-05,Satara,Maharashtra,India,Email,New
+CUST00238,Arjun,Kulkarni,customer00238@example.com,2025-05-18,Ahmedabad,Gujarat,India,Organic Search,Returning
+CUST00239,Kabir,Sharma,customer00239@example.com,2025-04-27,Chennai,Tamil Nadu,India,Email,Returning
+CUST00240,Vivaan,Mehta,customer00240@example.com,2025-08-17,Chennai,Tamil Nadu,India,Paid Search,New
+CUST00241,Ishita,Patil,customer00241@example.com,2025-05-29,Nashik,Maharashtra,India,Email,Returning
+CUST00242,Ananya,Mehta,customer00242@example.com,2025-03-26,Pune,Maharashtra,India,Referral,Loyal
+CUST00243,Sara,Kulkarni,customer00243@example.com,2024-12-14,Ahmedabad,Gujarat,India,Email,Loyal
+CUST00244,Aarav,Iyer,customer00244@example.com,2025-04-19,Hyderabad,Telangana,India,Social Media,Returning
+CUST00245,Aarav,Iyer,customer00245@example.com,2025-02-12,Chennai,Tamil Nadu,India,Email,Loyal
+CUST00246,Vivaan,Iyer,customer00246@example.com,2025-10-21,Satara,Maharashtra,India,Organic Search,New
+CUST00247,Ishita,Joshi,customer00247@example.com,2025-07-03,Nagpur,Maharashtra,India,Referral,Returning
+CUST00248,Riya,Deshmukh,customer00248@example.com,2025-05-16,Bengaluru,Karnataka,India,Email,Loyal
+CUST00249,Aarav,Iyer,customer00249@example.com,2025-02-19,Pune,Maharashtra,India,Email,New
+CUST00250,Ananya,Reddy,customer00250@example.com,2025-11-04,Pune,Maharashtra,India,Referral,Returning
+CUST00251,Meera,Joshi,customer00251@example.com,2025-04-19,Ahmedabad,Gujarat,India,Paid Search,Loyal
+CUST00252,Riya,Joshi,customer00252@example.com,2025-01-26,Pune,Maharashtra,India,Social Media,Loyal
+CUST00253,Meera,Kulkarni,customer00253@example.com,2025-11-07,Ahmedabad,Gujarat,India,Social Media,New
+CUST00254,Kabir,Mehta,customer00254@example.com,2024-12-29,Delhi,Delhi,India,Organic Search,New
+CUST00255,Ishita,Iyer,customer00255@example.com,2025-04-10,Hyderabad,Telangana,India,Social Media,Returning
+CUST00256,Aarav,Reddy,customer00256@example.com,2025-07-09,Pune,Maharashtra,India,Paid Search,New
+CUST00257,Arjun,Khan,customer00257@example.com,2025-08-14,Satara,Maharashtra,India,Email,Loyal
+CUST00258,Vivaan,Joshi,customer00258@example.com,2024-12-22,Chennai,Tamil Nadu,India,Referral,New
+CUST00259,Vivaan,Gupta,customer00259@example.com,2025-09-21,Nashik,Maharashtra,India,Referral,Loyal
+CUST00260,Kabir,Deshmukh,customer00260@example.com,2025-01-28,Satara,Maharashtra,India,Referral,New
+CUST00261,Aditya,Mehta,customer00261@example.com,2025-07-24,Chennai,Tamil Nadu,India,Social Media,New
+CUST00262,Vivaan,Khan,customer00262@example.com,2025-07-12,Satara,Maharashtra,India,Email,Returning
+CUST00263,Vivaan,Joshi,customer00263@example.com,2025-05-08,Nagpur,Maharashtra,India,Social Media,New
+CUST00264,Aditya,Patil,customer00264@example.com,2025-08-19,Chennai,Tamil Nadu,India,Organic Search,Loyal
+CUST00265,Ishita,Gupta,customer00265@example.com,2025-05-29,Nagpur,Maharashtra,India,Paid Search,New
+CUST00266,Aditya,Deshmukh,customer00266@example.com,2025-03-12,Pune,Maharashtra,India,Paid Search,Loyal
+CUST00267,Vivaan,Iyer,customer00267@example.com,2025-10-18,Bengaluru,Karnataka,India,Referral,Returning
+CUST00268,Sara,Reddy,customer00268@example.com,2025-11-14,Ahmedabad,Gujarat,India,Email,Loyal
+CUST00269,Riya,Gupta,customer00269@example.com,2025-02-16,Ahmedabad,Gujarat,India,Referral,New
+CUST00270,Meera,Deshmukh,customer00270@example.com,2025-04-20,Nashik,Maharashtra,India,Email,New
+CUST00271,Arjun,Patil,customer00271@example.com,2025-05-08,Chennai,Tamil Nadu,India,Referral,Returning
+CUST00272,Aarav,Gupta,customer00272@example.com,2025-04-26,Mumbai,Maharashtra,India,Organic Search,Loyal
+CUST00273,Sara,Mehta,customer00273@example.com,2025-08-17,Pune,Maharashtra,India,Referral,Returning
+CUST00274,Arjun,Sharma,customer00274@example.com,2025-07-19,Ahmedabad,Gujarat,India,Email,Loyal
+CUST00275,Riya,Mehta,customer00275@example.com,2025-08-01,Delhi,Delhi,India,Email,New
+CUST00276,Meera,Patil,customer00276@example.com,2025-05-25,Mumbai,Maharashtra,India,Organic Search,Loyal
+CUST00277,Aarav,Khan,customer00277@example.com,2025-11-28,Bengaluru,Karnataka,India,Referral,Returning
+CUST00278,Arjun,Mehta,customer00278@example.com,2025-02-20,Nagpur,Maharashtra,India,Social Media,Returning
+CUST00279,Kabir,Joshi,customer00279@example.com,2025-05-23,Hyderabad,Telangana,India,Email,New
+CUST00280,Vivaan,Gupta,customer00280@example.com,2025-01-18,Chennai,Tamil Nadu,India,Email,Loyal
+CUST00281,Ananya,Deshmukh,customer00281@example.com,2025-11-02,Satara,Maharashtra,India,Email,New
+CUST00282,Vivaan,Mehta,customer00282@example.com,2025-11-05,Chennai,Tamil Nadu,India,Paid Search,Returning
+CUST00283,Kabir,Iyer,customer00283@example.com,2025-10-01,Hyderabad,Telangana,India,Organic Search,Returning
+CUST00284,Kabir,Gupta,customer00284@example.com,2025-02-04,Nagpur,Maharashtra,India,Email,New
+CUST00285,Arjun,Gupta,customer00285@example.com,2024-12-10,Satara,Maharashtra,India,Social Media,Returning
+CUST00286,Ishita,Gupta,customer00286@example.com,2025-08-06,Bengaluru,Karnataka,India,Paid Search,New
+CUST00287,Aditya,Patil,customer00287@example.com,2025-05-01,Bengaluru,Karnataka,India,Organic Search,Loyal
+CUST00288,Arjun,Sharma,customer00288@example.com,2025-11-04,Nagpur,Maharashtra,India,Social Media,Loyal
+CUST00289,Sara,Joshi,customer00289@example.com,2025-02-17,Bengaluru,Karnataka,India,Paid Search,New
+CUST00290,Aditya,Reddy,customer00290@example.com,2024-12-23,Ahmedabad,Gujarat,India,Referral,Returning
+CUST00291,Meera,Mehta,customer00291@example.com,2025-04-25,Delhi,Delhi,India,Referral,New
+CUST00292,Ishita,Deshmukh,customer00292@example.com,2025-07-29,Nagpur,Maharashtra,India,Paid Search,Returning
+CUST00293,Meera,Reddy,customer00293@example.com,2025-04-24,Ahmedabad,Gujarat,India,Referral,Loyal
+CUST00294,Kabir,Iyer,customer00294@example.com,2025-03-13,Nagpur,Maharashtra,India,Email,New
+CUST00295,Aarav,Reddy,customer00295@example.com,2025-06-09,Hyderabad,Telangana,India,Email,New
+CUST00296,Vivaan,Deshmukh,customer00296@example.com,2025-01-12,Nagpur,Maharashtra,India,Paid Search,Returning
+CUST00297,Arjun,Iyer,customer00297@example.com,2025-07-12,Nashik,Maharashtra,India,Organic Search,New
+CUST00298,Riya,Sharma,customer00298@example.com,2025-07-01,Nashik,Maharashtra,India,Organic Search,Returning
+CUST00299,Riya,Khan,customer00299@example.com,2025-06-16,Nagpur,Maharashtra,India,Organic Search,Returning
+CUST00300,Aarav,Gupta,customer00300@example.com,2025-01-20,Delhi,Delhi,India,Social Media,New
+CUST00301,Aarav,Deshmukh,customer00301@example.com,2025-07-30,Bengaluru,Karnataka,India,Paid Search,Loyal
+CUST00302,Meera,Mehta,customer00302@example.com,2024-12-03,Nashik,Maharashtra,India,Organic Search,New
+CUST00303,Ishita,Iyer,customer00303@example.com,2025-09-07,Hyderabad,Telangana,India,Email,Loyal
+CUST00304,Vivaan,Deshmukh,customer00304@example.com,2025-04-01,Satara,Maharashtra,India,Social Media,New
+CUST00305,Ishita,Joshi,customer00305@example.com,2025-10-24,Mumbai,Maharashtra,India,Email,Returning
+CUST00306,Vivaan,Reddy,customer00306@example.com,2025-10-02,Pune,Maharashtra,India,Email,New
+CUST00307,Sara,Khan,customer00307@example.com,2025-02-12,Nagpur,Maharashtra,India,Social Media,Returning
+CUST00308,Sara,Gupta,customer00308@example.com,2025-04-03,Mumbai,Maharashtra,India,Email,Returning
+CUST00309,Vivaan,Kulkarni,customer00309@example.com,2025-06-03,Bengaluru,Karnataka,India,Organic Search,Loyal
+CUST00310,Arjun,Kulkarni,customer00310@example.com,2025-09-10,Nagpur,Maharashtra,India,Organic Search,Returning
+CUST00311,Aarav,Joshi,customer00311@example.com,2025-06-10,Nashik,Maharashtra,India,Social Media,Loyal
+CUST00312,Riya,Patil,customer00312@example.com,2025-05-26,Mumbai,Maharashtra,India,Paid Search,Loyal
+CUST00313,Sara,Gupta,customer00313@example.com,2025-02-07,Pune,Maharashtra,India,Organic Search,Returning
+CUST00314,Riya,Iyer,customer00314@example.com,2025-11-16,Nagpur,Maharashtra,India,Referral,Loyal
+CUST00315,Aditya,Iyer,customer00315@example.com,2025-01-02,Nashik,Maharashtra,India,Referral,New
+CUST00316,Ishita,Sharma,customer00316@example.com,2025-03-13,Hyderabad,Telangana,India,Organic Search,Returning
+CUST00317,Arjun,Joshi,customer00317@example.com,2025-09-05,Hyderabad,Telangana,India,Referral,Returning
+CUST00318,Ishita,Deshmukh,customer00318@example.com,2025-06-01,Mumbai,Maharashtra,India,Organic Search,Loyal
+CUST00319,Ananya,Patil,customer00319@example.com,2025-06-07,Chennai,Tamil Nadu,India,Referral,Returning
+CUST00320,Kabir,Gupta,customer00320@example.com,2025-03-06,Nashik,Maharashtra,India,Referral,Loyal
+CUST00321,Riya,Kulkarni,customer00321@example.com,2025-04-16,Nashik,Maharashtra,India,Organic Search,Loyal
+CUST00322,Vivaan,Joshi,customer00322@example.com,2025-10-05,Satara,Maharashtra,India,Paid Search,Loyal
+CUST00323,Riya,Patil,customer00323@example.com,2025-01-10,Hyderabad,Telangana,India,Social Media,Loyal
+CUST00324,Ananya,Reddy,customer00324@example.com,2025-10-05,Hyderabad,Telangana,India,Referral,New
+CUST00325,Riya,Reddy,customer00325@example.com,2024-12-22,Nashik,Maharashtra,India,Social Media,Loyal
+CUST00326,Ananya,Sharma,customer00326@example.com,2025-01-08,Satara,Maharashtra,India,Referral,Returning
+CUST00327,Aditya,Sharma,customer00327@example.com,2025-02-12,Nagpur,Maharashtra,India,Email,Loyal
+CUST00328,Aarav,Iyer,customer00328@example.com,2025-01-04,Nashik,Maharashtra,India,Paid Search,Loyal
+CUST00329,Riya,Joshi,customer00329@example.com,2025-09-17,Chennai,Tamil Nadu,India,Organic Search,Loyal
+CUST00330,Meera,Gupta,customer00330@example.com,2025-06-09,Bengaluru,Karnataka,India,Referral,New
+CUST00331,Aditya,Kulkarni,customer00331@example.com,2025-06-06,Ahmedabad,Gujarat,India,Referral,Returning
+CUST00332,Ishita,Patil,customer00332@example.com,2024-12-14,Hyderabad,Telangana,India,Paid Search,Returning
+CUST00333,Kabir,Kulkarni,customer00333@example.com,2025-01-30,Nagpur,Maharashtra,India,Social Media,Returning
+CUST00334,Ishita,Mehta,customer00334@example.com,2025-04-26,Nashik,Maharashtra,India,Referral,New
+CUST00335,Aditya,Patil,customer00335@example.com,2025-07-20,Pune,Maharashtra,India,Paid Search,Loyal
+CUST00336,Vivaan,Gupta,customer00336@example.com,2025-11-07,Nashik,Maharashtra,India,Social Media,Loyal
+CUST00337,Arjun,Kulkarni,customer00337@example.com,2025-04-28,Pune,Maharashtra,India,Social Media,New
+CUST00338,Riya,Kulkarni,customer00338@example.com,2025-03-25,Bengaluru,Karnataka,India,Organic Search,New
+CUST00339,Ishita,Reddy,customer00339@example.com,2024-12-14,Bengaluru,Karnataka,India,Social Media,Loyal
+CUST00340,Riya,Reddy,customer00340@example.com,2025-09-09,Ahmedabad,Gujarat,India,Paid Search,Loyal
+CUST00341,Vivaan,Deshmukh,customer00341@example.com,2025-06-22,Pune,Maharashtra,India,Referral,Loyal
+CUST00342,Kabir,Mehta,customer00342@example.com,2025-01-07,Satara,Maharashtra,India,Paid Search,Returning
+CUST00343,Meera,Reddy,customer00343@example.com,2025-11-14,Pune,Maharashtra,India,Email,Returning
+CUST00344,Arjun,Mehta,customer00344@example.com,2025-03-04,Bengaluru,Karnataka,India,Paid Search,Returning
+CUST00345,Aarav,Patil,customer00345@example.com,2025-08-23,Nagpur,Maharashtra,India,Paid Search,Returning
+CUST00346,Aditya,Gupta,customer00346@example.com,2025-11-29,Bengaluru,Karnataka,India,Paid Search,Returning
+CUST00347,Ananya,Patil,customer00347@example.com,2025-04-08,Nagpur,Maharashtra,India,Paid Search,Loyal
+CUST00348,Ananya,Iyer,customer00348@example.com,2025-10-17,Nagpur,Maharashtra,India,Social Media,Loyal
+CUST00349,Vivaan,Kulkarni,customer00349@example.com,2025-10-25,Nagpur,Maharashtra,India,Paid Search,Loyal
+CUST00350,Aditya,Iyer,customer00350@example.com,2025-11-03,Ahmedabad,Gujarat,India,Email,Loyal
+CUST00351,Riya,Mehta,customer00351@example.com,2024-12-22,Ahmedabad,Gujarat,India,Organic Search,New
+CUST00352,Sara,Deshmukh,customer00352@example.com,2025-10-30,Mumbai,Maharashtra,India,Paid Search,Loyal
+CUST00353,Sara,Sharma,customer00353@example.com,2025-08-12,Satara,Maharashtra,India,Email,Returning
+CUST00354,Meera,Khan,customer00354@example.com,2025-11-16,Hyderabad,Telangana,India,Referral,Returning
+CUST00355,Vivaan,Sharma,customer00355@example.com,2025-02-19,Nashik,Maharashtra,India,Referral,Returning
+CUST00356,Meera,Khan,customer00356@example.com,2025-05-24,Nashik,Maharashtra,India,Email,New
+CUST00357,Riya,Gupta,customer00357@example.com,2025-06-23,Chennai,Tamil Nadu,India,Paid Search,Returning
+CUST00358,Arjun,Patil,customer00358@example.com,2025-05-13,Nagpur,Maharashtra,India,Paid Search,Returning
+CUST00359,Ananya,Reddy,customer00359@example.com,2025-04-06,Pune,Maharashtra,India,Paid Search,New
+CUST00360,Ananya,Joshi,customer00360@example.com,2025-10-12,Mumbai,Maharashtra,India,Referral,New
+CUST00361,Riya,Mehta,customer00361@example.com,2025-05-10,Bengaluru,Karnataka,India,Paid Search,New
+CUST00362,Arjun,Reddy,customer00362@example.com,2025-08-13,Nashik,Maharashtra,India,Social Media,Returning
+CUST00363,Vivaan,Joshi,customer00363@example.com,2025-08-16,Mumbai,Maharashtra,India,Referral,New
+CUST00364,Sara,Gupta,customer00364@example.com,2024-12-25,Delhi,Delhi,India,Organic Search,Returning
+CUST00365,Sara,Reddy,customer00365@example.com,2025-04-26,Nashik,Maharashtra,India,Email,New
+CUST00366,Kabir,Iyer,customer00366@example.com,2025-04-15,Pune,Maharashtra,India,Social Media,Returning
+CUST00367,Aarav,Joshi,customer00367@example.com,2024-12-27,Chennai,Tamil Nadu,India,Email,Loyal
+CUST00368,Riya,Kulkarni,customer00368@example.com,2025-04-27,Delhi,Delhi,India,Organic Search,Returning
+CUST00369,Meera,Kulkarni,customer00369@example.com,2025-04-23,Nagpur,Maharashtra,India,Email,Loyal
+CUST00370,Vivaan,Iyer,customer00370@example.com,2025-01-19,Ahmedabad,Gujarat,India,Referral,Returning
+CUST00371,Arjun,Gupta,customer00371@example.com,2025-02-12,Chennai,Tamil Nadu,India,Paid Search,Loyal
+CUST00372,Kabir,Kulkarni,customer00372@example.com,2024-12-21,Nagpur,Maharashtra,India,Organic Search,New
+CUST00373,Riya,Reddy,customer00373@example.com,2025-08-23,Bengaluru,Karnataka,India,Referral,New
+CUST00374,Arjun,Iyer,customer00374@example.com,2025-05-17,Ahmedabad,Gujarat,India,Email,Returning
+CUST00375,Kabir,Mehta,customer00375@example.com,2025-05-03,Bengaluru,Karnataka,India,Email,Returning
+CUST00376,Arjun,Kulkarni,customer00376@example.com,2025-08-08,Nagpur,Maharashtra,India,Email,Returning
+CUST00377,Aarav,Gupta,customer00377@example.com,2025-05-19,Nashik,Maharashtra,India,Organic Search,Returning
+CUST00378,Ananya,Sharma,customer00378@example.com,2025-10-02,Ahmedabad,Gujarat,India,Referral,Returning
+CUST00379,Sara,Khan,customer00379@example.com,2024-12-27,Ahmedabad,Gujarat,India,Email,Returning
+CUST00380,Arjun,Mehta,customer00380@example.com,2025-06-13,Bengaluru,Karnataka,India,Paid Search,Loyal
+CUST00381,Aarav,Mehta,customer00381@example.com,2025-11-24,Delhi,Delhi,India,Organic Search,New
+CUST00382,Meera,Gupta,customer00382@example.com,2025-07-03,Mumbai,Maharashtra,India,Paid Search,Returning
+CUST00383,Kabir,Kulkarni,customer00383@example.com,2025-10-10,Delhi,Delhi,India,Referral,Loyal
+CUST00384,Aditya,Kulkarni,customer00384@example.com,2025-03-17,Mumbai,Maharashtra,India,Email,Returning
+CUST00385,Arjun,Joshi,customer00385@example.com,2025-05-10,Nashik,Maharashtra,India,Paid Search,Returning
+CUST00386,Riya,Kulkarni,customer00386@example.com,2025-05-31,Nagpur,Maharashtra,India,Social Media,Loyal
+CUST00387,Ishita,Khan,customer00387@example.com,2025-04-22,Nashik,Maharashtra,India,Email,Returning
+CUST00388,Ananya,Deshmukh,customer00388@example.com,2025-11-26,Delhi,Delhi,India,Paid Search,Loyal
+CUST00389,Riya,Reddy,customer00389@example.com,2025-05-28,Nashik,Maharashtra,India,Email,Loyal
+CUST00390,Ananya,Patil,customer00390@example.com,2025-09-20,Hyderabad,Telangana,India,Email,Returning
+CUST00391,Riya,Iyer,customer00391@example.com,2025-04-28,Satara,Maharashtra,India,Organic Search,Returning
+CUST00392,Riya,Reddy,customer00392@example.com,2025-11-01,Pune,Maharashtra,India,Social Media,Loyal
+CUST00393,Ishita,Khan,customer00393@example.com,2025-09-02,Nashik,Maharashtra,India,Social Media,Loyal
+CUST00394,Aditya,Patil,customer00394@example.com,2025-10-12,Hyderabad,Telangana,India,Email,New
+CUST00395,Aarav,Kulkarni,customer00395@example.com,2025-03-26,Delhi,Delhi,India,Paid Search,New
+CUST00396,Kabir,Gupta,customer00396@example.com,2025-07-30,Pune,Maharashtra,India,Organic Search,Loyal
+CUST00397,Aarav,Kulkarni,customer00397@example.com,2025-02-19,Bengaluru,Karnataka,India,Referral,Loyal
+CUST00398,Meera,Khan,customer00398@example.com,2025-04-27,Nashik,Maharashtra,India,Social Media,Returning
+CUST00399,Vivaan,Mehta,customer00399@example.com,2025-03-29,Mumbai,Maharashtra,India,Email,Loyal
+CUST00400,Aditya,Joshi,customer00400@example.com,2025-03-01,Mumbai,Maharashtra,India,Organic Search,Returning
+CUST00401,Aditya,Deshmukh,customer00401@example.com,2024-12-20,Nashik,Maharashtra,India,Organic Search,Returning
+CUST00402,Sara,Patil,customer00402@example.com,2025-05-21,Ahmedabad,Gujarat,India,Social Media,Returning
+CUST00403,Arjun,Reddy,customer00403@example.com,2025-02-07,Nagpur,Maharashtra,India,Email,Returning
+CUST00404,Ishita,Patil,customer00404@example.com,2025-05-19,Hyderabad,Telangana,India,Paid Search,Loyal
+CUST00405,Ananya,Iyer,customer00405@example.com,2024-12-08,Nashik,Maharashtra,India,Social Media,Returning
+CUST00406,Ishita,Iyer,customer00406@example.com,2025-10-09,Ahmedabad,Gujarat,India,Referral,Returning
+CUST00407,Riya,Patil,customer00407@example.com,2025-06-24,Nagpur,Maharashtra,India,Organic Search,New
+CUST00408,Meera,Gupta,customer00408@example.com,2025-04-07,Bengaluru,Karnataka,India,Organic Search,Returning
+CUST00409,Ishita,Reddy,customer00409@example.com,2025-04-16,Satara,Maharashtra,India,Social Media,Returning
+CUST00410,Sara,Sharma,customer00410@example.com,2025-04-13,Ahmedabad,Gujarat,India,Social Media,Loyal
+CUST00411,Aarav,Patil,customer00411@example.com,2025-07-27,Delhi,Delhi,India,Social Media,New
+CUST00412,Arjun,Deshmukh,customer00412@example.com,2025-11-19,Satara,Maharashtra,India,Organic Search,Loyal
+CUST00413,Riya,Mehta,customer00413@example.com,2025-03-24,Hyderabad,Telangana,India,Paid Search,New
+CUST00414,Aditya,Reddy,customer00414@example.com,2025-10-07,Nashik,Maharashtra,India,Social Media,Returning
+CUST00415,Meera,Kulkarni,customer00415@example.com,2025-11-06,Nagpur,Maharashtra,India,Paid Search,New
+CUST00416,Vivaan,Kulkarni,customer00416@example.com,2025-07-17,Ahmedabad,Gujarat,India,Email,Loyal
+CUST00417,Vivaan,Mehta,customer00417@example.com,2025-01-27,Chennai,Tamil Nadu,India,Organic Search,Loyal
+CUST00418,Ishita,Mehta,customer00418@example.com,2025-09-01,Nagpur,Maharashtra,India,Paid Search,New
+CUST00419,Arjun,Reddy,customer00419@example.com,2025-01-29,Chennai,Tamil Nadu,India,Paid Search,Loyal
+CUST00420,Meera,Patil,customer00420@example.com,2025-08-19,Ahmedabad,Gujarat,India,Referral,New
+CUST00421,Aditya,Kulkarni,customer00421@example.com,2025-07-01,Nashik,Maharashtra,India,Referral,Loyal
+CUST00422,Arjun,Reddy,customer00422@example.com,2025-11-10,Mumbai,Maharashtra,India,Social Media,Loyal
+CUST00423,Kabir,Deshmukh,customer00423@example.com,2024-12-02,Mumbai,Maharashtra,India,Paid Search,Loyal
+CUST00424,Aarav,Joshi,customer00424@example.com,2025-05-26,Pune,Maharashtra,India,Organic Search,Loyal
+CUST00425,Vivaan,Reddy,customer00425@example.com,2024-12-17,Mumbai,Maharashtra,India,Social Media,Returning
+CUST00426,Aditya,Joshi,customer00426@example.com,2025-06-10,Bengaluru,Karnataka,India,Referral,Returning
+CUST00427,Kabir,Patil,customer00427@example.com,2025-11-15,Satara,Maharashtra,India,Email,New
+CUST00428,Vivaan,Iyer,customer00428@example.com,2025-09-02,Chennai,Tamil Nadu,India,Referral,Loyal
+CUST00429,Ishita,Sharma,customer00429@example.com,2024-12-12,Bengaluru,Karnataka,India,Social Media,Returning
+CUST00430,Kabir,Kulkarni,customer00430@example.com,2025-06-13,Nagpur,Maharashtra,India,Paid Search,New
+CUST00431,Riya,Iyer,customer00431@example.com,2025-04-21,Nashik,Maharashtra,India,Paid Search,Loyal
+CUST00432,Aarav,Joshi,customer00432@example.com,2025-10-11,Pune,Maharashtra,India,Organic Search,New
+CUST00433,Vivaan,Patil,customer00433@example.com,2025-10-01,Delhi,Delhi,India,Organic Search,Returning
+CUST00434,Aarav,Khan,customer00434@example.com,2024-12-23,Ahmedabad,Gujarat,India,Referral,Returning
+CUST00435,Arjun,Khan,customer00435@example.com,2024-12-29,Delhi,Delhi,India,Paid Search,Loyal
+CUST00436,Ishita,Mehta,customer00436@example.com,2025-05-13,Hyderabad,Telangana,India,Email,Loyal
+CUST00437,Ishita,Deshmukh,customer00437@example.com,2025-02-12,Chennai,Tamil Nadu,India,Email,New
+CUST00438,Ananya,Deshmukh,customer00438@example.com,2025-01-01,Satara,Maharashtra,India,Email,Loyal
+CUST00439,Kabir,Kulkarni,customer00439@example.com,2025-08-11,Bengaluru,Karnataka,India,Organic Search,Returning
+CUST00440,Arjun,Gupta,customer00440@example.com,2025-11-22,Satara,Maharashtra,India,Referral,Returning
+CUST00441,Ananya,Joshi,customer00441@example.com,2025-03-05,Bengaluru,Karnataka,India,Email,Returning
+CUST00442,Ishita,Deshmukh,customer00442@example.com,2025-11-28,Delhi,Delhi,India,Paid Search,Returning
+CUST00443,Arjun,Joshi,customer00443@example.com,2025-07-02,Mumbai,Maharashtra,India,Email,Loyal
+CUST00444,Kabir,Khan,customer00444@example.com,2025-04-10,Bengaluru,Karnataka,India,Paid Search,Returning
+CUST00445,Meera,Gupta,customer00445@example.com,2025-01-17,Pune,Maharashtra,India,Email,Loyal
+CUST00446,Aarav,Deshmukh,customer00446@example.com,2025-06-12,Delhi,Delhi,India,Email,Loyal
+CUST00447,Vivaan,Khan,customer00447@example.com,2025-09-27,Mumbai,Maharashtra,India,Email,New
+CUST00448,Ishita,Gupta,customer00448@example.com,2025-05-05,Nashik,Maharashtra,India,Organic Search,New
+CUST00449,Vivaan,Reddy,customer00449@example.com,2025-04-04,Delhi,Delhi,India,Email,Loyal
+CUST00450,Kabir,Khan,customer00450@example.com,2025-09-09,Delhi,Delhi,India,Social Media,Returning
+CUST00451,Meera,Kulkarni,customer00451@example.com,2025-10-29,Satara,Maharashtra,India,Social Media,Returning
+CUST00452,Riya,Kulkarni,customer00452@example.com,2025-08-12,Hyderabad,Telangana,India,Referral,New
+CUST00453,Riya,Khan,customer00453@example.com,2025-06-08,Nashik,Maharashtra,India,Social Media,Returning
+CUST00454,Sara,Khan,customer00454@example.com,2025-02-13,Mumbai,Maharashtra,India,Organic Search,Returning
+CUST00455,Sara,Mehta,customer00455@example.com,2025-07-02,Nagpur,Maharashtra,India,Social Media,New
+CUST00456,Riya,Khan,customer00456@example.com,2025-06-13,Delhi,Delhi,India,Email,New
+CUST00457,Arjun,Gupta,customer00457@example.com,2025-04-11,Nashik,Maharashtra,India,Referral,Loyal
+CUST00458,Meera,Iyer,customer00458@example.com,2025-05-30,Nashik,Maharashtra,India,Paid Search,New
+CUST00459,Meera,Iyer,customer00459@example.com,2025-09-04,Nagpur,Maharashtra,India,Organic Search,Loyal
+CUST00460,Vivaan,Sharma,customer00460@example.com,2024-12-04,Mumbai,Maharashtra,India,Referral,New
+CUST00461,Vivaan,Iyer,customer00461@example.com,2024-12-05,Delhi,Delhi,India,Paid Search,Loyal
+CUST00462,Riya,Sharma,customer00462@example.com,2025-10-13,Nashik,Maharashtra,India,Email,Returning
+CUST00463,Aarav,Sharma,customer00463@example.com,2025-08-30,Nashik,Maharashtra,India,Email,Returning
+CUST00464,Aarav,Kulkarni,customer00464@example.com,2025-04-20,Mumbai,Maharashtra,India,Email,Returning
+CUST00465,Arjun,Joshi,customer00465@example.com,2025-03-02,Mumbai,Maharashtra,India,Organic Search,New
+CUST00466,Aditya,Khan,customer00466@example.com,2025-03-09,Nagpur,Maharashtra,India,Email,Loyal
+CUST00467,Riya,Deshmukh,customer00467@example.com,2025-06-22,Hyderabad,Telangana,India,Organic Search,Returning
+CUST00468,Meera,Mehta,customer00468@example.com,2025-04-04,Satara,Maharashtra,India,Paid Search,Returning
+CUST00469,Aarav,Patil,customer00469@example.com,2025-06-26,Pune,Maharashtra,India,Referral,Returning
+CUST00470,Meera,Sharma,customer00470@example.com,2025-10-23,Nagpur,Maharashtra,India,Organic Search,Loyal
+CUST00471,Vivaan,Reddy,customer00471@example.com,2025-07-11,Bengaluru,Karnataka,India,Social Media,Loyal
+CUST00472,Arjun,Sharma,customer00472@example.com,2025-03-28,Pune,Maharashtra,India,Paid Search,Loyal
+CUST00473,Meera,Deshmukh,customer00473@example.com,2024-12-24,Ahmedabad,Gujarat,India,Organic Search,Loyal
+CUST00474,Arjun,Mehta,customer00474@example.com,2025-11-02,Hyderabad,Telangana,India,Organic Search,New
+CUST00475,Aarav,Khan,customer00475@example.com,2025-09-27,Chennai,Tamil Nadu,India,Paid Search,Loyal
+CUST00476,Vivaan,Deshmukh,customer00476@example.com,2025-02-22,Satara,Maharashtra,India,Email,New
+CUST00477,Kabir,Kulkarni,customer00477@example.com,2025-05-19,Ahmedabad,Gujarat,India,Referral,Loyal
+CUST00478,Vivaan,Kulkarni,customer00478@example.com,2025-05-27,Bengaluru,Karnataka,India,Organic Search,New
+CUST00479,Ishita,Patil,customer00479@example.com,2025-05-24,Satara,Maharashtra,India,Email,Loyal
+CUST00480,Kabir,Gupta,customer00480@example.com,2024-12-16,Ahmedabad,Gujarat,India,Social Media,Returning
+CUST00481,Ishita,Gupta,customer00481@example.com,2025-09-10,Nashik,Maharashtra,India,Referral,Returning
+CUST00482,Sara,Joshi,customer00482@example.com,2025-01-13,Bengaluru,Karnataka,India,Email,Returning
+CUST00483,Vivaan,Patil,customer00483@example.com,2025-04-17,Delhi,Delhi,India,Paid Search,Returning
+CUST00484,Kabir,Gupta,customer00484@example.com,2025-06-03,Bengaluru,Karnataka,India,Organic Search,New
+CUST00485,Ananya,Reddy,customer00485@example.com,2025-06-03,Mumbai,Maharashtra,India,Social Media,New
+CUST00486,Vivaan,Iyer,customer00486@example.com,2025-07-09,Bengaluru,Karnataka,India,Referral,Loyal
+CUST00487,Arjun,Joshi,customer00487@example.com,2025-01-22,Nagpur,Maharashtra,India,Organic Search,New
+CUST00488,Arjun,Patil,customer00488@example.com,2025-10-02,Chennai,Tamil Nadu,India,Email,Returning
+CUST00489,Aarav,Deshmukh,customer00489@example.com,2025-06-30,Satara,Maharashtra,India,Referral,New
+CUST00490,Ishita,Mehta,customer00490@example.com,2025-08-24,Nagpur,Maharashtra,India,Paid Search,Loyal
+CUST00491,Aditya,Iyer,customer00491@example.com,2025-04-17,Satara,Maharashtra,India,Social Media,Returning
+CUST00492,Aditya,Patil,customer00492@example.com,2025-02-24,Nashik,Maharashtra,India,Referral,Returning
+CUST00493,Ananya,Reddy,customer00493@example.com,2025-01-09,Satara,Maharashtra,India,Social Media,Returning
+CUST00494,Meera,Mehta,customer00494@example.com,2025-10-12,Delhi,Delhi,India,Paid Search,Returning
+CUST00495,Aditya,Deshmukh,customer00495@example.com,2024-12-04,Pune,Maharashtra,India,Referral,Returning
+CUST00496,Kabir,Gupta,customer00496@example.com,2025-07-14,Ahmedabad,Gujarat,India,Social Media,Returning
+CUST00497,Aditya,Deshmukh,customer00497@example.com,2025-05-14,Ahmedabad,Gujarat,India,Email,Loyal
+CUST00498,Meera,Gupta,customer00498@example.com,2025-03-01,Delhi,Delhi,India,Referral,Returning
+CUST00499,Meera,Mehta,customer00499@example.com,2025-04-04,Hyderabad,Telangana,India,Social Media,Returning
+CUST00500,Kabir,Gupta,customer00500@example.com,2025-01-28,Hyderabad,Telangana,India,Email,New
+CUST00501,Arjun,Iyer,customer00501@example.com,2025-11-15,Ahmedabad,Gujarat,India,Email,New
+CUST00502,Ishita,Reddy,customer00502@example.com,2025-04-29,Nashik,Maharashtra,India,Organic Search,Returning
+CUST00503,Aditya,Deshmukh,customer00503@example.com,2025-04-03,Nashik,Maharashtra,India,Social Media,Loyal
+CUST00504,Kabir,Joshi,customer00504@example.com,2025-01-07,Bengaluru,Karnataka,India,Referral,Loyal
+CUST00505,Sara,Joshi,customer00505@example.com,2025-08-31,Nashik,Maharashtra,India,Email,Loyal
+CUST00506,Arjun,Sharma,customer00506@example.com,2025-06-03,Satara,Maharashtra,India,Email,Loyal
+CUST00507,Vivaan,Khan,customer00507@example.com,2025-11-02,Pune,Maharashtra,India,Social Media,New
+CUST00508,Aarav,Mehta,customer00508@example.com,2025-10-27,Ahmedabad,Gujarat,India,Referral,Returning
+CUST00509,Vivaan,Sharma,customer00509@example.com,2025-01-20,Satara,Maharashtra,India,Social Media,New
+CUST00510,Arjun,Kulkarni,customer00510@example.com,2025-09-24,Nagpur,Maharashtra,India,Email,New
+CUST00511,Riya,Joshi,customer00511@example.com,2025-07-26,Nashik,Maharashtra,India,Email,Loyal
+CUST00512,Aditya,Gupta,customer00512@example.com,2024-12-13,Nagpur,Maharashtra,India,Referral,New
+CUST00513,Kabir,Patil,customer00513@example.com,2025-01-29,Hyderabad,Telangana,India,Paid Search,Returning
+CUST00514,Riya,Reddy,customer00514@example.com,2025-03-16,Hyderabad,Telangana,India,Email,Returning
+CUST00515,Meera,Patil,customer00515@example.com,2025-07-13,Chennai,Tamil Nadu,India,Referral,Returning
+CUST00516,Ananya,Sharma,customer00516@example.com,2025-11-29,Pune,Maharashtra,India,Organic Search,New
+CUST00517,Vivaan,Iyer,customer00517@example.com,2025-04-04,Chennai,Tamil Nadu,India,Email,New
+CUST00518,Aditya,Gupta,customer00518@example.com,2025-09-13,Nagpur,Maharashtra,India,Referral,Returning
+CUST00519,Kabir,Iyer,customer00519@example.com,2025-03-06,Delhi,Delhi,India,Referral,Returning
+CUST00520,Sara,Khan,customer00520@example.com,2025-07-19,Mumbai,Maharashtra,India,Email,Returning
+CUST00521,Aarav,Khan,customer00521@example.com,2025-03-16,Satara,Maharashtra,India,Social Media,Loyal
+CUST00522,Sara,Patil,customer00522@example.com,2025-09-01,Pune,Maharashtra,India,Paid Search,Returning
+CUST00523,Ishita,Reddy,customer00523@example.com,2025-01-28,Chennai,Tamil Nadu,India,Social Media,Loyal
+CUST00524,Arjun,Gupta,customer00524@example.com,2025-10-02,Nashik,Maharashtra,India,Referral,Loyal
+CUST00525,Sara,Patil,customer00525@example.com,2025-05-28,Satara,Maharashtra,India,Social Media,Returning
+CUST00526,Aditya,Deshmukh,customer00526@example.com,2025-10-11,Ahmedabad,Gujarat,India,Email,New
+CUST00527,Riya,Patil,customer00527@example.com,2025-04-02,Bengaluru,Karnataka,India,Social Media,New
+CUST00528,Riya,Iyer,customer00528@example.com,2025-08-19,Bengaluru,Karnataka,India,Referral,Returning
+CUST00529,Aditya,Mehta,customer00529@example.com,2025-06-15,Ahmedabad,Gujarat,India,Referral,New
+CUST00530,Arjun,Iyer,customer00530@example.com,2025-09-11,Nashik,Maharashtra,India,Paid Search,Returning
+CUST00531,Aditya,Iyer,customer00531@example.com,2025-05-11,Hyderabad,Telangana,India,Referral,Loyal
+CUST00532,Riya,Sharma,customer00532@example.com,2025-08-06,Mumbai,Maharashtra,India,Paid Search,New
+CUST00533,Arjun,Kulkarni,customer00533@example.com,2025-10-31,Satara,Maharashtra,India,Referral,Returning
+CUST00534,Kabir,Reddy,customer00534@example.com,2025-08-08,Nashik,Maharashtra,India,Paid Search,New
+CUST00535,Aarav,Khan,customer00535@example.com,2025-04-29,Ahmedabad,Gujarat,India,Organic Search,Returning
+CUST00536,Arjun,Deshmukh,customer00536@example.com,2025-02-25,Delhi,Delhi,India,Referral,Loyal
+CUST00537,Arjun,Kulkarni,customer00537@example.com,2025-01-27,Nashik,Maharashtra,India,Email,New
+CUST00538,Arjun,Gupta,customer00538@example.com,2025-09-04,Hyderabad,Telangana,India,Organic Search,Loyal
+CUST00539,Arjun,Khan,customer00539@example.com,2025-07-06,Nashik,Maharashtra,India,Organic Search,Loyal
+CUST00540,Ananya,Sharma,customer00540@example.com,2025-07-19,Delhi,Delhi,India,Social Media,Returning
+CUST00541,Meera,Patil,customer00541@example.com,2025-04-01,Pune,Maharashtra,India,Paid Search,Loyal
+CUST00542,Riya,Mehta,customer00542@example.com,2025-10-20,Ahmedabad,Gujarat,India,Referral,New
+CUST00543,Aditya,Khan,customer00543@example.com,2025-03-16,Ahmedabad,Gujarat,India,Organic Search,Loyal
+CUST00544,Arjun,Deshmukh,customer00544@example.com,2025-10-02,Chennai,Tamil Nadu,India,Email,New
+CUST00545,Ananya,Deshmukh,customer00545@example.com,2025-09-20,Chennai,Tamil Nadu,India,Social Media,Loyal
+CUST00546,Aditya,Joshi,customer00546@example.com,2024-12-31,Pune,Maharashtra,India,Social Media,Loyal
+CUST00547,Aditya,Khan,customer00547@example.com,2025-02-13,Bengaluru,Karnataka,India,Social Media,New
+CUST00548,Meera,Iyer,customer00548@example.com,2025-09-22,Satara,Maharashtra,India,Social Media,Loyal
+CUST00549,Kabir,Reddy,customer00549@example.com,2025-01-08,Satara,Maharashtra,India,Organic Search,Returning
+CUST00550,Ananya,Gupta,customer00550@example.com,2025-07-21,Nagpur,Maharashtra,India,Referral,Returning
+CUST00551,Aarav,Patil,customer00551@example.com,2025-07-23,Ahmedabad,Gujarat,India,Social Media,New
+CUST00552,Kabir,Khan,customer00552@example.com,2025-07-08,Nagpur,Maharashtra,India,Paid Search,Returning
+CUST00553,Riya,Deshmukh,customer00553@example.com,2025-05-22,Hyderabad,Telangana,India,Email,Loyal
+CUST00554,Sara,Reddy,customer00554@example.com,2025-05-25,Bengaluru,Karnataka,India,Organic Search,New
+CUST00555,Meera,Sharma,customer00555@example.com,2025-02-02,Pune,Maharashtra,India,Paid Search,Returning
+CUST00556,Aarav,Joshi,customer00556@example.com,2025-03-14,Nashik,Maharashtra,India,Paid Search,Loyal
+CUST00557,Aditya,Deshmukh,customer00557@example.com,2025-01-17,Hyderabad,Telangana,India,Social Media,Returning
+CUST00558,Riya,Iyer,customer00558@example.com,2024-12-27,Pune,Maharashtra,India,Referral,Loyal
+CUST00559,Ishita,Joshi,customer00559@example.com,2025-11-01,Hyderabad,Telangana,India,Organic Search,Loyal
+CUST00560,Aarav,Khan,customer00560@example.com,2025-08-02,Pune,Maharashtra,India,Organic Search,New
+CUST00561,Ishita,Kulkarni,customer00561@example.com,2025-11-14,Ahmedabad,Gujarat,India,Referral,New
+CUST00562,Riya,Patil,customer00562@example.com,2025-07-05,Mumbai,Maharashtra,India,Paid Search,Returning
+CUST00563,Ishita,Joshi,customer00563@example.com,2025-01-15,Pune,Maharashtra,India,Organic Search,New
+CUST00564,Riya,Deshmukh,customer00564@example.com,2025-02-09,Chennai,Tamil Nadu,India,Referral,New
+CUST00565,Vivaan,Kulkarni,customer00565@example.com,2025-09-15,Bengaluru,Karnataka,India,Organic Search,Loyal
+CUST00566,Meera,Gupta,customer00566@example.com,2025-03-20,Bengaluru,Karnataka,India,Paid Search,Returning
+CUST00567,Meera,Khan,customer00567@example.com,2025-01-14,Ahmedabad,Gujarat,India,Organic Search,New
+CUST00568,Sara,Joshi,customer00568@example.com,2025-05-29,Pune,Maharashtra,India,Referral,Returning
+CUST00569,Ishita,Deshmukh,customer00569@example.com,2025-10-27,Bengaluru,Karnataka,India,Organic Search,New
+CUST00570,Sara,Mehta,customer00570@example.com,2025-10-08,Nagpur,Maharashtra,India,Social Media,Loyal
+CUST00571,Ananya,Khan,customer00571@example.com,2025-08-23,Mumbai,Maharashtra,India,Email,Loyal
+CUST00572,Kabir,Deshmukh,customer00572@example.com,2025-10-27,Delhi,Delhi,India,Organic Search,New
+CUST00573,Kabir,Patil,customer00573@example.com,2025-04-03,Nashik,Maharashtra,India,Referral,Loyal
+CUST00574,Vivaan,Kulkarni,customer00574@example.com,2024-12-07,Ahmedabad,Gujarat,India,Social Media,Returning
+CUST00575,Kabir,Mehta,customer00575@example.com,2025-07-04,Bengaluru,Karnataka,India,Social Media,Loyal
+CUST00576,Meera,Patil,customer00576@example.com,2024-12-09,Bengaluru,Karnataka,India,Email,New
+CUST00577,Ananya,Khan,customer00577@example.com,2024-12-21,Mumbai,Maharashtra,India,Organic Search,Returning
+CUST00578,Ananya,Kulkarni,customer00578@example.com,2025-07-01,Nagpur,Maharashtra,India,Referral,Loyal
+CUST00579,Vivaan,Kulkarni,customer00579@example.com,2025-09-02,Satara,Maharashtra,India,Email,New
+CUST00580,Vivaan,Deshmukh,customer00580@example.com,2025-01-10,Hyderabad,Telangana,India,Email,New
+CUST00581,Arjun,Gupta,customer00581@example.com,2025-06-19,Bengaluru,Karnataka,India,Email,Loyal
+CUST00582,Ananya,Joshi,customer00582@example.com,2025-04-02,Pune,Maharashtra,India,Organic Search,New
+CUST00583,Kabir,Patil,customer00583@example.com,2025-07-21,Pune,Maharashtra,India,Email,Loyal
+CUST00584,Ananya,Iyer,customer00584@example.com,2025-01-31,Mumbai,Maharashtra,India,Organic Search,Loyal
+CUST00585,Aarav,Iyer,customer00585@example.com,2025-08-12,Bengaluru,Karnataka,India,Social Media,Loyal
+CUST00586,Ananya,Iyer,customer00586@example.com,2025-06-09,Nagpur,Maharashtra,India,Paid Search,Loyal
+CUST00587,Vivaan,Sharma,customer00587@example.com,2025-05-21,Hyderabad,Telangana,India,Referral,Returning
+CUST00588,Vivaan,Deshmukh,customer00588@example.com,2025-11-30,Nagpur,Maharashtra,India,Email,Loyal
+CUST00589,Meera,Reddy,customer00589@example.com,2025-08-19,Pune,Maharashtra,India,Social Media,New
+CUST00590,Sara,Iyer,customer00590@example.com,2025-06-07,Nashik,Maharashtra,India,Paid Search,Returning
+CUST00591,Sara,Patil,customer00591@example.com,2025-03-27,Pune,Maharashtra,India,Email,New
+CUST00592,Aarav,Khan,customer00592@example.com,2024-12-24,Mumbai,Maharashtra,India,Referral,Returning
+CUST00593,Aditya,Iyer,customer00593@example.com,2024-12-19,Satara,Maharashtra,India,Email,Loyal
+CUST00594,Ishita,Gupta,customer00594@example.com,2025-04-07,Satara,Maharashtra,India,Referral,Loyal
+CUST00595,Ananya,Patil,customer00595@example.com,2025-09-19,Chennai,Tamil Nadu,India,Social Media,New
+CUST00596,Aarav,Iyer,customer00596@example.com,2025-03-25,Nagpur,Maharashtra,India,Email,New
+CUST00597,Vivaan,Reddy,customer00597@example.com,2025-04-24,Satara,Maharashtra,India,Social Media,Returning
+CUST00598,Arjun,Reddy,customer00598@example.com,2024-12-05,Pune,Maharashtra,India,Social Media,New
+CUST00599,Sara,Deshmukh,customer00599@example.com,2025-10-15,Hyderabad,Telangana,India,Paid Search,Returning
+CUST00600,Sara,Reddy,customer00600@example.com,2025-03-11,Chennai,Tamil Nadu,India,Email,New

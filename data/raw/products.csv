@@ -1,0 +1,81 @@
+product_id,product_name,category,brand,unit_price,cost_price,launch_date,stock_quantity,is_active
+PROD0001,Smartphone Model 01,Electronics,Aster,7783.15,5913.01,2024-12-20,177,True
+PROD0002,Smartwatch Model 02,Electronics,Everyday Co.,47564.22,22851.69,2025-06-28,157,True
+PROD0003,Smartwatch Model 03,Electronics,Vivid,10498.16,8135.39,2023-08-15,497,True
+PROD0004,Headphones Model 04,Electronics,CorePlus,35669.13,18116.64,2024-08-10,358,True
+PROD0005,Tablet Model 05,Electronics,Nova,23085.36,16260.63,2024-11-13,68,False
+PROD0006,Smartwatch Model 06,Electronics,Everyday Co.,4019.08,2613.79,2023-10-26,121,True
+PROD0007,Smartwatch Model 07,Electronics,Everyday Co.,13271.25,7624.37,2025-10-13,376,True
+PROD0008,Smartphone Model 08,Electronics,Aster,16107.47,9045.74,2023-11-01,399,True
+PROD0009,Smartwatch Model 09,Electronics,UrbanNest,8023.9,4247.15,2024-08-04,61,True
+PROD0010,Laptop Model 10,Electronics,Vivid,48242.35,26161.39,2024-03-12,436,True
+PROD0011,Laptop Model 11,Electronics,Everyday Co.,4793.92,3462.55,2025-05-28,308,True
+PROD0012,Headphones Model 12,Electronics,Nova,10986.53,8096.76,2025-06-12,127,True
+PROD0013,Laptop Model 13,Electronics,UrbanNest,19993.35,9890.41,2025-10-01,89,True
+PROD0014,Tablet Model 14,Electronics,Everyday Co.,47619.2,35065.85,2024-12-29,127,True
+PROD0015,Headphones Model 15,Electronics,Nova,23263.55,16776.95,2023-06-27,31,True
+PROD0016,Laptop Model 16,Electronics,Everyday Co.,6796.55,4941.79,2025-03-21,480,True
+PROD0017,T-Shirt Model 17,Fashion,Nova,29241.49,16306.41,2023-08-20,101,False
+PROD0018,Sneakers Model 18,Fashion,Nova,40522.14,20568.78,2023-07-28,482,False
+PROD0019,Dress Model 19,Fashion,Everyday Co.,2816.69,2132.91,2024-07-23,254,True
+PROD0020,Sneakers Model 20,Fashion,Aster,19321.65,11747.55,2023-12-23,140,True
+PROD0021,Backpack Model 21,Fashion,CorePlus,22466.77,11785.83,2025-03-07,125,True
+PROD0022,Dress Model 22,Fashion,Nova,25094.91,18691.53,2023-09-12,143,False
+PROD0023,Backpack Model 23,Fashion,Aster,7120.63,3843.98,2025-03-21,410,True
+PROD0024,Sneakers Model 24,Fashion,Vivid,49473.36,35352.41,2024-12-23,400,False
+PROD0025,Sneakers Model 25,Fashion,Vivid,17398.5,11303.72,2024-03-17,92,True
+PROD0026,Sneakers Model 26,Fashion,Nova,16148.22,8812.18,2025-09-20,241,True
+PROD0027,Jeans Model 27,Fashion,Nova,38412.06,29956.86,2024-02-23,336,True
+PROD0028,T-Shirt Model 28,Fashion,Aster,13546.39,9819.58,2025-01-24,433,False
+PROD0029,Jeans Model 29,Fashion,Aster,17933.79,13123.35,2024-02-12,303,True
+PROD0030,Backpack Model 30,Fashion,Nova,40368.65,27825.62,2025-06-04,358,True
+PROD0031,Backpack Model 31,Fashion,Aster,47393.67,30762.38,2025-10-18,414,False
+PROD0032,T-Shirt Model 32,Fashion,Nova,27243.59,14511.76,2023-08-11,119,True
+PROD0033,Bedsheet Model 33,Home & Kitchen,CorePlus,1290.42,804.44,2024-01-07,412,True
+PROD0034,Bedsheet Model 34,Home & Kitchen,Nova,17235.72,9190.74,2023-07-07,75,True
+PROD0035,Bedsheet Model 35,Home & Kitchen,Nova,38786.01,28466.77,2024-07-01,360,False
+PROD0036,Bedsheet Model 36,Home & Kitchen,Aster,29425.03,17095.01,2023-11-23,374,False
+PROD0037,Bedsheet Model 37,Home & Kitchen,Aster,39654.57,30462.59,2025-06-08,495,True
+PROD0038,Cookware Set Model 38,Home & Kitchen,Vivid,11394.89,7482.85,2024-04-24,375,True
+PROD0039,Coffee Maker Model 39,Home & Kitchen,Vivid,6629.21,4631.49,2025-11-02,394,True
+PROD0040,Coffee Maker Model 40,Home & Kitchen,Aster,9349.46,5380.29,2025-03-30,289,True
+PROD0041,Mixer Grinder Model 41,Home & Kitchen,Aster,46853.38,24466.51,2024-06-04,163,True
+PROD0042,Bedsheet Model 42,Home & Kitchen,Vivid,31918.48,24542.88,2023-06-26,135,True
+PROD0043,Bedsheet Model 43,Home & Kitchen,Nova,12702.18,6355.39,2025-06-21,0,True
+PROD0044,Cookware Set Model 44,Home & Kitchen,Vivid,19481.07,13632.37,2024-10-31,451,False
+PROD0045,Vacuum Cleaner Model 45,Home & Kitchen,CorePlus,17756.19,10522.39,2025-04-11,388,True
+PROD0046,Mixer Grinder Model 46,Home & Kitchen,UrbanNest,8384.03,4209.73,2023-07-05,163,True
+PROD0047,Cookware Set Model 47,Home & Kitchen,Vivid,47597.61,23906.38,2023-11-26,374,True
+PROD0048,Mixer Grinder Model 48,Home & Kitchen,UrbanNest,27488.2,20600.68,2025-02-12,314,False
+PROD0049,Moisturizer Model 49,Beauty,CorePlus,35313.88,21520.17,2024-09-01,80,True
+PROD0050,Moisturizer Model 50,Beauty,Vivid,5332.51,2888.43,2025-05-28,283,True
+PROD0051,Face Wash Model 51,Beauty,Nova,33131.72,18859.24,2024-07-21,292,False
+PROD0052,Sunscreen Model 52,Beauty,Nova,7933.42,4666.82,2024-04-11,421,False
+PROD0053,Moisturizer Model 53,Beauty,Everyday Co.,10223.84,4986.38,2024-04-08,500,True
+PROD0054,Sunscreen Model 54,Beauty,Vivid,23836.46,12267.5,2024-10-27,458,True
+PROD0055,Moisturizer Model 55,Beauty,UrbanNest,4829.5,3106.52,2024-07-09,189,True
+PROD0056,Sunscreen Model 56,Beauty,UrbanNest,22455.03,12552.11,2024-02-01,428,True
+PROD0057,Face Wash Model 57,Beauty,Nova,28343.06,14889.72,2025-04-29,176,False
+PROD0058,Hair Dryer Model 58,Beauty,Nova,48544.07,31889.47,2025-10-22,198,False
+PROD0059,Sunscreen Model 59,Beauty,CorePlus,48291.7,33133.92,2024-02-11,243,True
+PROD0060,Face Wash Model 60,Beauty,CorePlus,4224.07,3171.57,2025-01-19,461,True
+PROD0061,Moisturizer Model 61,Beauty,Aster,6278.01,4439.54,2024-01-17,413,True
+PROD0062,Sunscreen Model 62,Beauty,Aster,6571.44,3988.95,2025-10-04,321,True
+PROD0063,Face Wash Model 63,Beauty,Nova,41755.17,23272.91,2024-07-16,284,False
+PROD0064,Hair Dryer Model 64,Beauty,Vivid,27737.09,20441.88,2025-11-25,6,False
+PROD0065,Cricket Kit Model 65,Sports,CorePlus,5892.19,3092.77,2025-01-31,388,True
+PROD0066,Yoga Mat Model 66,Sports,UrbanNest,46268.93,30019.52,2025-11-19,274,True
+PROD0067,Fitness Band Model 67,Sports,CorePlus,43931.31,24568.19,2025-02-27,242,True
+PROD0068,Cricket Kit Model 68,Sports,CorePlus,8858.33,5322.9,2025-05-12,355,False
+PROD0069,Dumbbells Model 69,Sports,Everyday Co.,2227.49,1663.65,2024-02-13,25,False
+PROD0070,Yoga Mat Model 70,Sports,UrbanNest,46065.5,34508.1,2025-09-29,406,True
+PROD0071,Yoga Mat Model 71,Sports,Aster,15754.18,11545.51,2023-10-30,153,False
+PROD0072,Fitness Band Model 72,Sports,CorePlus,38769.34,22341.24,2025-04-06,45,True
+PROD0073,Fitness Band Model 73,Sports,Everyday Co.,22253.31,16779.66,2024-10-23,388,True
+PROD0074,Running Shoes Model 74,Sports,Nova,41104.56,26084.17,2024-04-28,363,False
+PROD0075,Cricket Kit Model 75,Sports,Nova,7041.8,5178.46,2023-12-09,98,True
+PROD0076,Fitness Band Model 76,Sports,Nova,41897.74,23246.84,2024-06-18,360,True
+PROD0077,Cricket Kit Model 77,Sports,Vivid,13916.68,10118.15,2025-03-26,472,True
+PROD0078,Fitness Band Model 78,Sports,CorePlus,34154.37,18873.07,2024-09-13,90,False
+PROD0079,Running Shoes Model 79,Sports,UrbanNest,29467.95,17236.63,2025-07-20,425,True
+PROD0080,Running Shoes Model 80,Sports,CorePlus,14467.95,8622.46,2025-08-21,494,True
