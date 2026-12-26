@@ -1,42 +1,33 @@
-
 # E-commerce Product Analytics
 
-An end-to-end data analytics project focused on analyzing e-commerce sales, customer behavior, product performance, website activity, and business trends.
+An end-to-end data analytics project focused on analyzing e-commerce sales, customer behavior, product performance, website engagement, and business trends.
 
-This project uses **Python, PostgreSQL, SQL, and Power BI** to explore business data, identify meaningful insights, and build interactive dashboards to support data-driven decisions.
-
-
-
+This project uses **Python, PostgreSQL, SQL, and Power BI** to explore business data, identify meaningful insights, and develop interactive dashboards that support data-driven business decisions.
 
 ## Project Objectives
 
 - Analyze overall sales and revenue performance.
 - Identify top-performing products and categories.
 - Understand customer purchasing behavior and repeat purchases.
-- Evaluate customer acquisition channels.
-- Analyze website activity and the purchase funnel.
+- Evaluate customer acquisition channels and traffic sources.
+- Analyze website engagement and the shopping conversion funnel.
 - Examine product reviews, ratings, and returns.
-- Build interactive Power BI dashboards.
+- Perform RFM (Recency, Frequency, Monetary) customer segmentation.
+- Develop interactive Power BI dashboards.
 - Generate actionable business recommendations.
-
-
-
-
 
 ## Tools & Technologies
 
-- **Python:** Data loading, data validation, and quality checks.
-- **PostgreSQL:** Database creation, data storage, and SQL analysis.
-- **SQL:** Business queries and data analysis.
-- **Power BI:** Interactive dashboards and data visualization.
-- **Microsoft Word:** Business insights and reporting.
-- **Jupyter Notebook:** Data exploration and validation.
-- **VS Code:** Project development and file management.
-
-
-
-
-
+| Tool | Purpose |
+|---|---|
+| Python | Data loading, cleaning, validation, and analysis |
+| Pandas | Data manipulation and transformation |
+| PostgreSQL | Database creation and data storage |
+| SQL | Business queries and analysis |
+| Power BI | Interactive dashboards and visualization |
+| Jupyter Notebook | Data exploration and analysis |
+| VS Code | Project development |
+| Git & GitHub | Version control and project hosting |
 
 ## Dataset Overview
 
@@ -54,80 +45,96 @@ The project contains 8 related datasets with a total of 13,120 records.
 | Returns | 90 |
 | **Total** | **13,120** |
 
-
-
-
-
 ## Project Workflow
 
-1. **Data Loading:** Loaded 8 CSV datasets into Python using Pandas.
-2. **Data Quality Checks:** Checked missing values, duplicates, invalid dates, and data consistency.
-3. **Database Management:** Created PostgreSQL tables and imported all datasets.
+1. **Data Loading:** Loaded eight CSV datasets into Python using Pandas.
+2. **Data Quality Validation:** Checked missing values, duplicate records, invalid dates, primary keys, foreign keys, and business rules.
+3. **Database Management:** Created PostgreSQL tables and imported the datasets.
 4. **SQL Analysis:** Performed business analysis using SQL queries.
-5. **Dashboard Development:** Created interactive Power BI dashboards.
-6. **Business Reporting:** Prepared a Business Insights Report with key findings and recommendations.
-
-
-
-
-
-
+5. **Exploratory Data Analysis:** Analyzed sales, customers, products, returns, and website activity using Python.
+6. **Customer Segmentation:** Applied RFM analysis to segment customers based on purchasing behavior.
+7. **Dashboard Development:** Developed interactive Power BI dashboards.
+8. **Business Reporting:** Prepared business insights, KPI summaries, and analytical reports.
 
 ## Key Business Metrics
 
 | Metric | Result |
 |---|---:|
-| Total Delivered Revenue | ₹26,010,236.65 |
+| Total Orders | 832 |
 | Delivered Orders | 768 |
-| All Registered Customers | 600 |
+| Delivered Revenue | ₹26,010,236.65 |
+| Registered Customers | 600 |
+| Customers with Delivered Orders | 448 |
+| Repeat Customers | 217 |
 | Average Order Value | ₹33,867.50 |
-| Repeat Purchase Rate | 36.17% |
 | Average Product Rating | 3.79 / 5 |
 | Cart Abandonment Rate | 48.39% |
+| Delivery Rate | 92.31% |
 
-*Note: Revenue and Average Order Value are calculated using delivered orders only. Repeat Purchase Rate uses all 600 registered customers as the denominator.*
-
-
-
-
-
-
+**Metric definitions:**
+- Delivered revenue and Average Order Value are calculated using delivered orders only.
+- Repeat Purchase Rate is 36.17%, calculated as 217 repeat customers divided by 600 registered customers.
+- Among customers with at least one delivered order, 48.44% were repeat customers.
+- Cart abandonment rate is calculated using the project's cart activity data.
+- Delivery rate is calculated as delivered orders divided by total orders.
 
 ## Key Business Insights
 
-- **Sales Performance:** Delivered revenue reached ₹26.01 million from 768 orders.
+- **Sales Performance:** Delivered revenue reached ₹26.01 million from 768 delivered orders.
 - **Product Categories:** Home & Kitchen generated the highest delivered revenue.
-- **Traffic Sources:** Organic Search contributed the highest delivered revenue.
-- **Customer Behavior:** 217 customers made more than one delivered purchase.
-- **Device Performance:** Mobile users contributed the highest delivered revenue.
-- **Product Returns:** Fashion had the highest category return rate at 11.06%.
-- **Customer Ratings:** The average product rating was approximately 3.79 out of 5.
-- **Shopping Funnel:** The analysis identified opportunities to improve cart conversion and reduce abandonment.
+- **Traffic Sources:** Organic Search generated the highest delivered revenue among website traffic sources.
+- **Customer Retention:** Repeat customers contributed 69.73% of delivered revenue.
+- **Customer Segmentation:** Champions contributed 31.94% of delivered revenue.
+- **Device Performance:** Mobile had the highest session-based purchase conversion rate at 19.10%.
+- **Product Returns:** Fashion recorded the highest calculated category return rate at 11.06%.
+- **Shopping Funnel:** Cart abandonment was 48.39%, indicating an opportunity to investigate checkout friction.
+- **Product Ratings:** Average product rating was approximately 3.79 out of 5.
 
+## RFM Customer Segmentation
 
+RFM analysis was performed on 448 customers with at least one delivered order.
 
+Customers were scored using:
+- **Recency:** How recently a customer purchased.
+- **Frequency:** How often a customer purchased.
+- **Monetary:** How much a customer spent.
 
+Six customer segments were created:
 
+| Customer Segment | Customers | Revenue Contribution |
+|---|---:|---:|
+| Champions | 75 | 31.94% |
+| Loyal Customers | 109 | 22.96% |
+| At Risk | 85 | 20.77% |
+| Lost Customers | 94 | 13.57% |
+| Recent Customers | 47 | 5.83% |
+| Potential Loyalists | 38 | 4.93% |
+
+These segments use simplified, project-defined RFM scoring rules.
 
 ## Data Quality & Limitations
 
-- All 8 datasets passed the validation checks for missing values and duplicate records.
-- Primary key and foreign key checks were completed.
+- All eight datasets passed the final checks for missing values and duplicate rows.
+- Total records analyzed: 13,120.
+- Total columns across datasets: 69.
+- Missing values: 0.
+- Duplicate rows: 0.
+- Primary key and foreign key validations were performed.
 - Order totals were validated against order details.
 - Revenue analysis uses delivered orders unless otherwise specified.
-- Website funnel metrics are event-based and should not be interpreted as unique-user conversion rates.
-- Customer repeat purchase rate is based on delivered orders and all registered customers.
+- Website conversion metrics are based on session-level event analysis and should not be interpreted as universal user conversion rates.
+- Repeat Purchase Rate uses all registered customers as its denominator.
+- RFM segmentation includes only customers with at least one delivered order.
 - Recent customer cohorts have shorter observation periods, which can affect repeat purchase comparisons.
-- Profit-related calculations represent gross estimates and do not include all operating expenses.
-
-
-
-
 
 ## Project Structure
 
 ```text
 Ecommerce-Product-Analytics/
+│
+├── .gitignore
+├── README.md
+├── DATA_DICTIONARY.md
 │
 ├── data/
 │   ├── raw/
@@ -137,35 +144,33 @@ Ecommerce-Product-Analytics/
 │   └── 01_data_quality_check.ipynb
 │
 ├── powerbi/
+│   └── Ecommerce-Product-Analytics.pbix
 │
 ├── reports/
+│   ├── rfm_customer_segment_summary.csv
+│   ├── rfm_individual_customer_analysis.csv
+│   ├── business_kpi_summary.csv
+│   ├── final_dataset_summary.csv
+│   ├── final_business_insights.csv
+│   └── project_completion_summary.csv
 │
 ├── scripts/
 │   ├── generate_datasets.py
 │   └── verify_datasets.py
 │
-├── sql/
-│   └── 01_sales_analysis.sql
-│
-├── DATA_DICTIONARY.md
-└── README.md
+└── sql/
+    └── 01_sales_analysis.sql
 ```
 
-
-
-
-
-
-
-
+*Note: Update the structure if your actual folder or file names differ.*
 
 ## Conclusion
 
-This project demonstrates an end-to-end e-commerce analytics workflow, from data validation and database management to SQL analysis and Power BI dashboard development.
+This project demonstrates an end-to-end e-commerce analytics workflow covering data validation, database management, SQL analysis, exploratory data analysis, customer segmentation, and Power BI dashboard development.
 
-It helped identify important business trends related to sales, customers, products, website activity, and returns.
+The analysis identifies important business trends related to revenue, customer retention, product performance, website engagement, and returns.
 
-The insights can help businesses make better decisions and improve their overall e-commerce performance.
+These findings can help businesses understand customer behavior, identify improvement opportunities, and make more informed decisions.
 
 ## Author
 

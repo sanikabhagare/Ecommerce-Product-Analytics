@@ -1,0 +1,7 @@
+customer_segment,total_customers,total_orders,total_revenue,average_recency,average_frequency,average_monetary_value,customer_percentage,revenue_contribution
+Champions,75,206,8307689.62,44.49,2.75,110769.19,16.74,31.94
+Loyal Customers,109,214,5971701.36,87.48,1.96,54786.25,24.33,22.96
+At Risk,85,169,5402541.49,238.74,1.99,63559.31,18.97,20.77
+Lost Customers,94,94,3528720.68,256.51,1.0,37539.58,20.98,13.57
+Recent Customers,47,47,1516135.75,48.04,1.0,32258.21,10.49,5.83
+Potential Loyalists,38,38,1283447.75,135.47,1.0,33774.94,8.48,4.93

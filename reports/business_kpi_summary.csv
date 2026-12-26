@@ -1,0 +1,9 @@
+metric,value
+Total Orders,832.0
+Delivered Orders,768.0
+Cancelled Orders,38.0
+Processing Orders,26.0
+Delivery Rate (%),92.31
+Cancellation Rate (%),4.57
+Processing Rate (%),3.12
+Average Order Value,33867.5

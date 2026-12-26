@@ -204,40 +204,52 @@ SELECT
 FROM orders
 WHERE order_status = 'Delivered';
 
--- 15. Product Category Profit Analysis
+-- 15. Product Category Gross Profit Analysis
 
 SELECT
     p.category,
     SUM(od.quantity) AS total_units_sold,
+
     ROUND(SUM(od.line_total), 2) AS total_revenue,
+
     ROUND(
         SUM(od.quantity * p.cost_price),
         2
     ) AS total_cost,
+
     ROUND(
         SUM(od.line_total) -
         SUM(od.quantity * p.cost_price),
         2
-    ) AS estimated_profit
+    ) AS estimated_gross_profit
+
 FROM order_details od
+
 JOIN orders o
     ON od.order_id = o.order_id
+
 JOIN products p
     ON od.product_id = p.product_id
-WHERE o.order_status = 'Delivered'
-GROUP BY p.category
-ORDER BY estimated_profit DESC;
 
--- 16. Product Category Profit Margin Analysis
+WHERE o.order_status = 'Delivered'
+
+GROUP BY p.category
+
+ORDER BY estimated_gross_profit DESC;
+
+-- 16. Product Category Gross Profit Margin Analysis
 
 SELECT
     p.category,
+
     ROUND(SUM(od.line_total), 2) AS total_revenue,
+
     ROUND(
         SUM(od.line_total) -
         SUM(od.quantity * p.cost_price),
         2
-    ) AS estimated_profit,
+    ) AS estimated_gross_profit,
+
     ROUND(
         (
             SUM(od.line_total) -
@@ -245,35 +257,50 @@ SELECT
         ) * 100.0 /
         NULLIF(SUM(od.line_total), 0),
         2
-    ) AS profit_margin_percentage
+    ) AS gross_profit_margin_percentage
+
 FROM order_details od
+
 JOIN orders o
     ON od.order_id = o.order_id
+
 JOIN products p
     ON od.product_id = p.product_id
+
 WHERE o.order_status = 'Delivered'
+
 GROUP BY p.category
-ORDER BY profit_margin_percentage DESC;
+
+ORDER BY gross_profit_margin_percentage DESC;
 
 
--- 17. Monthly Revenue and Profit Analysis
+-- 17. Monthly Revenue and Gross Profit Analysis
 
 SELECT
     TO_CHAR(o.order_timestamp, 'YYYY-MM') AS sales_month,
+
     COUNT(DISTINCT o.order_id) AS total_orders,
+
     ROUND(SUM(od.line_total), 2) AS total_revenue,
+
     ROUND(
         SUM(od.line_total) -
         SUM(od.quantity * p.cost_price),
         2
-    ) AS estimated_profit
+    ) AS estimated_gross_profit
+
 FROM orders o
+
 JOIN order_details od
     ON o.order_id = od.order_id
+
 JOIN products p
     ON od.product_id = p.product_id
+
 WHERE o.order_status = 'Delivered'
+
 GROUP BY TO_CHAR(o.order_timestamp, 'YYYY-MM')
+
 ORDER BY sales_month;
 
 -- 18. Device Type Performance Analysis
@@ -517,25 +544,35 @@ ORDER BY average_rating DESC;
 SELECT
     p.category,
     SUM(od.quantity) AS total_units_sold,
-    COALESCE(SUM(r.quantity_returned), 0) AS total_units_returned,
+    COALESCE(SUM(r.total_quantity_returned), 0) AS total_units_returned,
 
     ROUND(
-        COALESCE(SUM(r.quantity_returned), 0) * 100.0 /
+        COALESCE(SUM(r.total_quantity_returned), 0) * 100.0 /
         NULLIF(SUM(od.quantity), 0),
         2
     ) AS return_rate_percentage
 
 FROM order_details od
+
 JOIN orders o
     ON od.order_id = o.order_id
+
 JOIN products p
     ON od.product_id = p.product_id
-LEFT JOIN returns r
+
+LEFT JOIN (
+    SELECT
+        order_item_id,
+        SUM(quantity_returned) AS total_quantity_returned
+    FROM returns
+    GROUP BY order_item_id
+) r
     ON od.order_item_id = r.order_item_id
 
 WHERE o.order_status = 'Delivered'
 
 GROUP BY p.category
+
 ORDER BY return_rate_percentage DESC;
 
 -- 30. Top 10 Products by Customer Rating
@@ -589,14 +626,14 @@ SELECT
 
     SUM(od.quantity) AS total_units_sold,
 
-    COALESCE(SUM(r.quantity_returned), 0)
+    COALESCE(SUM(r.total_quantity_returned), 0)
         AS total_units_returned,
 
     ROUND(SUM(od.line_total), 2)
         AS total_revenue,
 
     ROUND(
-        COALESCE(SUM(r.quantity_returned), 0) * 100.0 /
+        COALESCE(SUM(r.total_quantity_returned), 0) * 100.0 /
         NULLIF(SUM(od.quantity), 0),
         2
     ) AS return_rate_percentage
@@ -609,7 +646,13 @@ JOIN orders o
 JOIN products p
     ON od.product_id = p.product_id
 
-LEFT JOIN returns r
+LEFT JOIN (
+    SELECT
+        order_item_id,
+        SUM(quantity_returned) AS total_quantity_returned
+    FROM returns
+    GROUP BY order_item_id
+) r
     ON od.order_item_id = r.order_item_id
 
 WHERE o.order_status = 'Delivered'
@@ -628,16 +671,17 @@ LIMIT 10;
 SELECT
     CASE
         WHEN discount_pct = 0 THEN 'No Discount'
-        WHEN discount_pct <= 10 THEN '1-10%'
-        WHEN discount_pct <= 20 THEN '11-20%'
-        WHEN discount_pct <= 30 THEN '21-30%'
+        WHEN discount_pct <= 0.10 THEN '1-10%'
+        WHEN discount_pct <= 0.20 THEN '11-20%'
+        WHEN discount_pct <= 0.30 THEN '21-30%'
         ELSE 'Above 30%'
     END AS discount_category,
 
     COUNT(order_item_id) AS total_order_items,
     SUM(quantity) AS total_units_sold,
 
-    ROUND(AVG(discount_pct), 2) AS average_discount_percentage,
+    ROUND(AVG(discount_pct) * 100, 2)
+        AS average_discount_percentage,
 
     ROUND(SUM(line_total), 2) AS total_revenue
 
@@ -651,9 +695,9 @@ WHERE o.order_status = 'Delivered'
 GROUP BY
     CASE
         WHEN discount_pct = 0 THEN 'No Discount'
-        WHEN discount_pct <= 10 THEN '1-10%'
-        WHEN discount_pct <= 20 THEN '11-20%'
-        WHEN discount_pct <= 30 THEN '21-30%'
+        WHEN discount_pct <= 0.10 THEN '1-10%'
+        WHEN discount_pct <= 0.20 THEN '11-20%'
+        WHEN discount_pct <= 0.30 THEN '21-30%'
         ELSE 'Above 30%'
     END
 
@@ -676,8 +720,7 @@ GROUP BY TO_CHAR(return_date, 'YYYY-MM')
 
 ORDER BY return_month;
 
-
--- 35. Monthly Return Rate Analysis
+-- 35. Monthly Return Activity vs Delivered Sales
 
 WITH monthly_sales AS (
     SELECT
@@ -699,22 +742,18 @@ monthly_returns AS (
 )
 
 SELECT
-    ms.sales_month,
-    ms.total_units_sold,
-    COALESCE(mr.total_units_returned, 0) AS total_units_returned,
+    COALESCE(ms.sales_month, mr.return_month) AS activity_month,
 
-    ROUND(
-        COALESCE(mr.total_units_returned, 0) * 100.0 /
-        NULLIF(ms.total_units_sold, 0),
-        2
-    ) AS return_rate_percentage
+    COALESCE(ms.total_units_sold, 0) AS total_units_sold,
+
+    COALESCE(mr.total_units_returned, 0) AS total_units_returned
 
 FROM monthly_sales ms
 
-LEFT JOIN monthly_returns mr
+FULL OUTER JOIN monthly_returns mr
     ON ms.sales_month = mr.return_month
 
-ORDER BY ms.sales_month;
+ORDER BY activity_month;
 
 -- 36. Product Brand Performance Analysis
 
@@ -731,7 +770,7 @@ SELECT
         SUM(od.line_total) -
         SUM(od.quantity * p.cost_price),
         2
-    ) AS estimated_profit
+    ) AS estimated_gross_profit
 
 FROM order_details od
 
@@ -747,7 +786,7 @@ GROUP BY p.brand
 
 ORDER BY total_revenue DESC;
 
--- 37. Brand Profit Margin Analysis
+-- 37. Brand Gross Profit Margin Analysis
 
 SELECT
     p.brand,
@@ -758,7 +797,7 @@ SELECT
         SUM(od.line_total) -
         SUM(od.quantity * p.cost_price),
         2
-    ) AS estimated_profit,
+    ) AS estimated_gross_profit,
 
     ROUND(
         (
@@ -767,7 +806,7 @@ SELECT
         ) * 100.0 /
         NULLIF(SUM(od.line_total), 0),
         2
-    ) AS profit_margin_percentage
+    ) AS gross_profit_margin_percentage
 
 FROM order_details od
 
@@ -781,7 +820,7 @@ WHERE o.order_status = 'Delivered'
 
 GROUP BY p.brand
 
-ORDER BY profit_margin_percentage DESC;
+ORDER BY gross_profit_margin_percentage DESC;
 
 -- 38. Product Inventory Analysis
 
@@ -849,15 +888,14 @@ GROUP BY category
 
 ORDER BY total_available_stock DESC;
 
+
 -- 41. Product Sales vs Current Inventory
 
 SELECT
     p.product_id,
     p.product_name,
     p.category,
-
     COALESCE(SUM(od.quantity), 0) AS total_units_sold,
-
     p.stock_quantity AS current_stock,
 
     CASE
@@ -869,12 +907,16 @@ SELECT
 
 FROM products p
 
-LEFT JOIN order_details od
+LEFT JOIN (
+    SELECT
+        od.product_id,
+        od.quantity
+    FROM order_details od
+    JOIN orders o
+        ON od.order_id = o.order_id
+    WHERE o.order_status = 'Delivered'
+) od
     ON p.product_id = od.product_id
-
-LEFT JOIN orders o
-    ON od.order_id = o.order_id
-    AND o.order_status = 'Delivered'
 
 GROUP BY
     p.product_id,
@@ -901,12 +943,17 @@ SELECT
 
 FROM products p
 
-LEFT JOIN order_details od
+LEFT JOIN (
+    SELECT
+        od.product_id,
+        od.quantity,
+        od.line_total
+    FROM order_details od
+    JOIN orders o
+        ON od.order_id = o.order_id
+    WHERE o.order_status = 'Delivered'
+) od
     ON p.product_id = od.product_id
-
-LEFT JOIN orders o
-    ON od.order_id = o.order_id
-    AND o.order_status = 'Delivered'
 
 WHERE p.stock_quantity <= 50
 
@@ -917,6 +964,7 @@ GROUP BY
     p.stock_quantity
 
 ORDER BY total_units_sold DESC;
+
 
 -- 43. Overall Inventory Value Analysis
 
@@ -962,7 +1010,7 @@ GROUP BY category
 
 ORDER BY inventory_cost_value DESC;
 
--- 45. Category-wise Inventory Profit Potential
+-- 45. Category-wise Inventory Gross Profit Potential
 
 SELECT
     category,
@@ -990,7 +1038,7 @@ SELECT
         ) * 100.0 /
         NULLIF(SUM(stock_quantity * unit_price), 0),
         2
-    ) AS potential_profit_margin_percentage
+    ) AS potential_gross_profit_margin_percentage
 
 FROM products
 
@@ -1017,12 +1065,16 @@ SELECT
 
 FROM products p
 
-LEFT JOIN order_details od
+LEFT JOIN (
+    SELECT
+        od.product_id,
+        od.quantity
+    FROM order_details od
+    JOIN orders o
+        ON od.order_id = o.order_id
+    WHERE o.order_status = 'Delivered'
+) od
     ON p.product_id = od.product_id
-
-LEFT JOIN orders o
-    ON od.order_id = o.order_id
-    AND o.order_status = 'Delivered'
 
 GROUP BY
     p.product_id,
@@ -1197,65 +1249,60 @@ ORDER BY days_since_last_order DESC
 
 LIMIT 10;
 
+
 -- 52. Customer RFM Segmentation
 
 WITH customer_rfm AS (
     SELECT
         customer_id,
-
         MAX(order_timestamp)::DATE AS last_order_date,
-
         CURRENT_DATE - MAX(order_timestamp)::DATE AS recency_days,
-
         COUNT(order_id) AS frequency,
-
         SUM(order_total) AS monetary_value
-
     FROM orders
-
     WHERE order_status = 'Delivered'
-
     GROUP BY customer_id
 )
 
 SELECT
     customer_id,
-
     recency_days,
-
     frequency,
-
     ROUND(monetary_value, 2) AS monetary_value,
 
     CASE
-        WHEN recency_days <= 30 THEN 'Recent Customer'
-        WHEN recency_days <= 90 THEN 'Active Customer'
-        WHEN recency_days <= 180 THEN 'At Risk Customer'
-        ELSE 'Inactive Customer'
+        WHEN recency_days <= 30
+             AND frequency >= 3
+             AND monetary_value >= 50000
+            THEN 'High Value Customer'
+
+        WHEN recency_days <= 90
+             AND frequency >= 2
+            THEN 'Loyal Customer'
+
+        WHEN recency_days > 180
+            THEN 'At Risk Customer'
+
+        ELSE 'Regular Customer'
     END AS customer_segment
 
 FROM customer_rfm
 
 ORDER BY recency_days ASC
-
 LIMIT 20;
+
+
 
 -- 53. Customer RFM Segment Summary
 
 WITH customer_rfm AS (
     SELECT
         customer_id,
-
         CURRENT_DATE - MAX(order_timestamp)::DATE AS recency_days,
-
         COUNT(order_id) AS frequency,
-
         SUM(order_total) AS monetary_value
-
     FROM orders
-
     WHERE order_status = 'Delivered'
-
     GROUP BY customer_id
 ),
 
@@ -1264,10 +1311,19 @@ segmented_customers AS (
         customer_id,
 
         CASE
-            WHEN recency_days <= 30 THEN 'Recent Customer'
-            WHEN recency_days <= 90 THEN 'Active Customer'
-            WHEN recency_days <= 180 THEN 'At Risk Customer'
-            ELSE 'Inactive Customer'
+            WHEN recency_days <= 30
+                 AND frequency >= 3
+                 AND monetary_value >= 50000
+                THEN 'High Value Customer'
+
+            WHEN recency_days <= 90
+                 AND frequency >= 2
+                THEN 'Loyal Customer'
+
+            WHEN recency_days > 180
+                THEN 'At Risk Customer'
+
+            ELSE 'Regular Customer'
         END AS customer_segment
 
     FROM customer_rfm
@@ -1275,7 +1331,6 @@ segmented_customers AS (
 
 SELECT
     customer_segment,
-
     COUNT(customer_id) AS total_customers,
 
     ROUND(
@@ -1289,6 +1344,7 @@ FROM segmented_customers
 GROUP BY customer_segment
 
 ORDER BY total_customers DESC;
+
 
 -- 54. Customer Segment Revenue Analysis
 
@@ -1362,7 +1418,8 @@ GROUP BY TO_CHAR(order_timestamp, 'YYYY-MM')
 
 ORDER BY order_month;
 
--- 56. Monthly New vs Returning Customer Analysis
+
+-- 56. Monthly New vs Returning Customer Order Analysis
 
 WITH customer_first_order AS (
     SELECT
@@ -1405,7 +1462,9 @@ GROUP BY TO_CHAR(o.order_timestamp, 'YYYY-MM')
 
 ORDER BY order_month;
 
--- 57. Monthly Returning Customer Percentage
+
+
+-- 57. Monthly Returning Customer Order Percentage
 
 WITH customer_first_order AS (
     SELECT
@@ -1450,22 +1509,20 @@ monthly_customer_orders AS (
 
 SELECT
     order_month,
-
     new_customer_orders,
-
     returning_customer_orders,
-
     total_orders,
 
     ROUND(
         returning_customer_orders * 100.0 /
         NULLIF(total_orders, 0),
         2
-    ) AS returning_customer_percentage
+    ) AS returning_customer_order_percentage
 
 FROM monthly_customer_orders
 
 ORDER BY order_month;
+
 
 
 -- 58. Customer Cohort Analysis - Monthly First Purchase
@@ -2142,7 +2199,8 @@ ORDER BY
         ELSE 3
     END;
 
-    -- 72. Customer Revenue Concentration
+   
+-- 72. Cumulative Customer Revenue Concentration
 
 WITH customer_revenue AS (
     SELECT
@@ -2203,6 +2261,7 @@ SELECT
     )
 FROM ranked_customers
 WHERE customer_rank <= CEIL(total_customers * 0.30);
+
 
 -- 73. Repeat Purchase Rate by Acquisition Channel
 
@@ -2467,7 +2526,8 @@ GROUP BY DATE_TRUNC('month', order_timestamp)
 
 ORDER BY DATE_TRUNC('month', order_timestamp);
 
--- 81. Monthly Customer Retention
+
+-- 81. Monthly Customer Retention Rate
 
 WITH monthly_customers AS (
     SELECT DISTINCT
@@ -2479,43 +2539,45 @@ WITH monthly_customers AS (
 
 retention AS (
     SELECT
-        current_month.sales_month,
-
-        COUNT(DISTINCT current_month.customer_id)
-            AS current_month_customers,
+        previous_month.sales_month + INTERVAL '1 month'
+            AS sales_month,
 
         COUNT(DISTINCT previous_month.customer_id)
+            AS previous_month_customers,
+
+        COUNT(DISTINCT current_month.customer_id)
             AS retained_customers
 
-    FROM monthly_customers current_month
+    FROM monthly_customers previous_month
 
-    LEFT JOIN monthly_customers previous_month
-        ON current_month.customer_id = previous_month.customer_id
-        AND previous_month.sales_month =
-            current_month.sales_month - INTERVAL '1 month'
+    LEFT JOIN monthly_customers current_month
+        ON previous_month.customer_id = current_month.customer_id
+        AND current_month.sales_month =
+            previous_month.sales_month + INTERVAL '1 month'
 
-    GROUP BY current_month.sales_month
+    GROUP BY previous_month.sales_month
 )
 
 SELECT
     TO_CHAR(sales_month, 'YYYY-MM') AS sales_month,
 
-    current_month_customers,
+    previous_month_customers,
 
     retained_customers,
 
-    current_month_customers - retained_customers
-        AS new_or_returning_customers,
+    previous_month_customers - retained_customers
+        AS customers_not_retained,
 
     ROUND(
         retained_customers * 100.0 /
-        NULLIF(current_month_customers, 0),
+        NULLIF(previous_month_customers, 0),
         2
     ) AS monthly_retention_percentage
 
 FROM retention
 
 ORDER BY sales_month;
+
 
 
 -- 82. Monthly Customer Churn
@@ -2568,7 +2630,8 @@ FROM monthly_churn
 
 ORDER BY previous_month;
 
--- 83. Customer Retention by Acquisition Channel
+
+-- 83. Repeat Purchase Rate by Acquisition Channel
 
 WITH customer_purchase AS (
     SELECT
@@ -2596,7 +2659,7 @@ SELECT
         COUNT(CASE WHEN cp.total_orders > 1 THEN 1 END)
         * 100.0 / COUNT(*),
         2
-    ) AS customer_retention_percentage
+    ) AS repeat_purchase_percentage
 
 FROM customer_purchase cp
 
@@ -2605,7 +2668,8 @@ JOIN customers c
 
 GROUP BY c.acquisition_channel
 
-ORDER BY customer_retention_percentage DESC;
+ORDER BY repeat_purchase_percentage DESC;
+
 
 -- 84. Average Customer Revenue by Acquisition Channel
 
