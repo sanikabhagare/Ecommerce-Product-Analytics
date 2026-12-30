@@ -31,7 +31,7 @@ This project uses **Python, PostgreSQL, SQL, and Power BI** to explore business 
 
 ## Dataset Overview
 
-The project contains 8 related datasets with a total of 13,120 records.
+The project contains 8 related datasets with a total of 13,120 records across 69 columns.
 
 | Dataset | Records |
 |---|---:|
@@ -71,7 +71,8 @@ The project contains 8 related datasets with a total of 13,120 records.
 | Cart Abandonment Rate | 48.39% |
 | Delivery Rate | 92.31% |
 
-**Metric definitions:**
+**Metric Definitions:**
+
 - Delivered revenue and Average Order Value are calculated using delivered orders only.
 - Repeat Purchase Rate is 36.17%, calculated as 217 repeat customers divided by 600 registered customers.
 - Among customers with at least one delivered order, 48.44% were repeat customers.
@@ -95,6 +96,7 @@ The project contains 8 related datasets with a total of 13,120 records.
 RFM analysis was performed on 448 customers with at least one delivered order.
 
 Customers were scored using:
+
 - **Recency:** How recently a customer purchased.
 - **Frequency:** How often a customer purchased.
 - **Monetary:** How much a customer spent.
@@ -109,6 +111,7 @@ Six customer segments were created:
 | Lost Customers | 94 | 13.57% |
 | Recent Customers | 47 | 5.83% |
 | Potential Loyalists | 38 | 4.93% |
+| **Total** | **448** | **100.00%** |
 
 These segments use simplified, project-defined RFM scoring rules.
 
@@ -126,6 +129,9 @@ These segments use simplified, project-defined RFM scoring rules.
 - Repeat Purchase Rate uses all registered customers as its denominator.
 - RFM segmentation includes only customers with at least one delivered order.
 - Recent customer cohorts have shorter observation periods, which can affect repeat purchase comparisons.
+- Revenue is not profit; gross profit estimates exclude operating, marketing, administrative, and other expenses.
+- Historical customer revenue is not a predictive Customer Lifetime Value model.
+- Discount analysis reports revenue by discount category and does not establish discount profitability.
 
 ## Project Structure
 
@@ -147,6 +153,8 @@ Ecommerce-Product-Analytics/
 │   └── Ecommerce-Product-Analytics.pbix
 │
 ├── reports/
+│   ├── Ecommerce_Product_Analytics_Business_Insights_Report.docx
+│   ├── Ecommerce_Product_Analytics_Business_Insights_Report.pdf
 │   ├── rfm_customer_segment_summary.csv
 │   ├── rfm_individual_customer_analysis.csv
 │   ├── business_kpi_summary.csv
@@ -161,8 +169,6 @@ Ecommerce-Product-Analytics/
 └── sql/
     └── 01_sales_analysis.sql
 ```
-
-*Note: Update the structure if your actual folder or file names differ.*
 
 ## Conclusion
 
